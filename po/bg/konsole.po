@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 03:25+0000\n"
-"PO-Revision-Date: 2026-09-22 23:23+0200\n"
+"PO-Revision-Date: 2026-11-29 12:11+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2034,7 +2034,7 @@ msgstr "Свойства на раздел"
 #: SaveHistoryAutoTask.cpp:63 SaveHistoryTask.cpp:71
 #, kde-format
 msgid "Save Output From %1"
-msgstr "Запис на изхода от %1"
+msgstr "Запазване на изхода от %1"
 
 #: SaveHistoryAutoTask.cpp:75 SaveHistoryTask.cpp:83
 #, kde-format
@@ -2344,7 +2344,7 @@ msgstr "Избери &ред"
 #: session/SessionController.cpp:760
 #, kde-format
 msgid "Save Output &As..."
-msgstr "Запис на &изхода като..."
+msgstr "Запазване на &изхода като..."
 
 #: session/SessionController.cpp:766
 #, kde-format
