@@ -737,9 +737,9 @@
 ><para
 ><guilabel
 >Sözcük kipi</guilabel
-> — Bu kipte (bazı) diziler ekranda tek tek karakter yerine bir bütün olarak görüntülenir. Bu, bir karakterin şekli kendisinden önceki veya sonraki karakterlere bağlı olduğunda Qt’un metni doğru şekilde oluşturmasını sağlar. Bu, bazı karakterlerin yanlış konumlandırılmasına neden olabilir. </para
+> — Bu kipte (bazı) dizgeler ekranda tek tek karakter yerine bir bütün olarak görüntülenir. Bu, bir karakterin şekli kendisinden önceki veya sonraki karakterlere bağlı olduğunda Qt’un metni doğru şekilde oluşturmasını sağlar. Bu, bazı karakterlerin yanlış konumlandırılmasına neden olabilir. </para
 ><para
->Boşluklar her zaman dizileri bozar, dolayısıyla her zaman doğru konumlarda olurlar. Bu, karakterlerin hiçbir zaman doğru konumlarından çok fazla uzaklaşmamasını sağlar. </para
+>Boşluklar her zaman dizgeleri bozar, dolayısıyla her zaman doğru konumlarda olurlar. Bu, karakterlerin hiçbir zaman doğru konumlarından çok fazla uzaklaşmamasını sağlar. </para
 ></listitem>
 
 <listitem
@@ -753,7 +753,7 @@
 ><para
 ><guilabel
 >ASCII karakterler</guilabel
-> — ASCII karakterlerini yukarıda açıklandığı gibi sözcükler halinde gruplayın. Bu seçeneğin en göze çarpan etkisi, bunun etkinleştirilmesinin programlama bitişik harflerini (bunları destekleyen yazı tipleri için) göstermesidir. Örneğin. &lt;= dizisi ⩽ olarak görüntülenebilir. </para
+> — ASCII karakterlerini yukarıda açıklandığı gibi sözcükler halinde gruplayın. Bu seçeneğin en göze çarpan etkisi, bunun etkinleştirilmesinin programlama bitişik harflerini (bunları destekleyen yazı tipleri için) göstermesidir. Örneğin, &lt;= dizgesi, ⩽ olarak görüntülenebilir. </para
 ></listitem>
 
 <listitem
@@ -3543,7 +3543,7 @@ Boşluk+Kontrol
 </itemizedlist>
 
 <para
->Ayrıca C-string sözdizimi ile de diziler kullanabilirsiniz; aşağıdaki kaçış dizileri kullanılabilirdir:</para>
+>Ayrıca C-string söz dizimi ile de dizgeler kullanabilirsiniz; aşağıdaki kaçış dizileri kullanılabilirdir:</para>
 
 <itemizedlist>
 <listitem
