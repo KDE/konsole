@@ -1,5 +1,7 @@
 include(ECMAddTests)
 
+find_package(Qt6 REQUIRED COMPONENTS GuiPrivate CorePrivate)
+
 ecm_add_test(
     KeyboardTranslatorTest.cpp
     LINK_LIBRARIES keyboardtranslator Qt::Test
@@ -31,7 +33,7 @@ ecm_add_tests(
     SessionTest.cpp
     ShellCommandTest.cpp
     TerminalTest.cpp
-    LINK_LIBRARIES konsoleprivate Qt::Test
+    LINK_LIBRARIES konsoleprivate Qt::Test Qt6::GuiPrivate Qt6::CorePrivate
 )
 
 ecm_add_test(

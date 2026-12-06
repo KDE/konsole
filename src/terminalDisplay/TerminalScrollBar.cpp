@@ -93,7 +93,11 @@ bool TerminalScrollBar::alternateScrolling() const
 
 void TerminalScrollBar::setAlternateScrolling(bool enable)
 {
+    if (_alternateScrolling == enable) {
+        return;
+    }
     _alternateScrolling = enable;
+    Q_EMIT alternateScrollingChanged(enable);
 }
 
 void TerminalScrollBar::setMarkerColor(QColor color)

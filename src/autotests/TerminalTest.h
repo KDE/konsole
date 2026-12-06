@@ -19,6 +19,9 @@ private Q_SLOTS:
     void testScrollBarPositions();
     void testColorTable();
     void testSize();
+    void testTouchScrollGrab();
+    void testTouchInput();
+    void testTouchScrollTranslation();
 
 private:
 };

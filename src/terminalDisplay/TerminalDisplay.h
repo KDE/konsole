@@ -235,6 +235,26 @@ public:
 
     void resetCursor();
 
+    // Grab/ungrab the QScroller touch gesture depending on whether the
+    // terminal program handles scrolling itself (mouse tracking).
+    void updateTouchScrollGrab();
+    bool touchScrollGrabbed() const
+    {
+        return _touchScrollGrabbed;
+    }
+
+    // Translate Qt-synthesized touchscreen mouse events into wheel events
+    // while the terminal program handles scrolling itself (mouse tracking or
+    // DECSET 1007). Returns true when the event was consumed.
+    bool handleTouchScrollMouseEvent(QMouseEvent *ev);
+    void replayTouchMouseEvent(QMouseEvent *ev, QEvent::Type type, Qt::MouseButtons buttons);
+    void sendTouchScrollWheel(const QPointF &pos, int dy, const QMouseEvent *ev);
+    void resetTouchScrollState();
+    bool touchScrollActive() const
+    {
+        return _touchScrollActive;
+    }
+
     void setPointerShape(Qt::CursorShape shape);
 
     QRect contentRect() const
@@ -762,6 +782,16 @@ private: // data members
     bool _bidiTableDirOverride = true;
     bool _usesMouseTracking = false;
     bool _allowMouseTracking = true;
+    bool _touchScrollGrabbed = false;
+    // Touch gesture state while QScroller is bypassed:
+    // pending  - press deferred, direction not decided yet
+    // active   - vertical swipe, emitting wheel events
+    // replayed - press handed back to normal mouse handling (horizontal drag)
+    bool _touchScrollPending = false;
+    bool _touchScrollActive = false;
+    bool _touchScrollReplayed = false;
+    QPointF _touchScrollOrigin;
+    QPointF _touchScrollLast;
     bool _bracketedPasteMode = false;
 
     QPoint _iPntSel; // initial selection point

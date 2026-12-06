@@ -98,6 +98,11 @@ public:
 
     void updatePalette(const QPalette &pal);
 
+Q_SIGNALS:
+    // Emitted when the terminal program toggles DECSET 1007 (alternate
+    // scrolling), i.e. it wants scroll events translated to arrow keys.
+    void alternateScrollingChanged(bool enable);
+
 public Q_SLOTS:
 
     void scrollBarPositionChanged(int value);

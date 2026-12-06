@@ -33,6 +33,7 @@
 #include <QStyle>
 #include <QTimer>
 #include <QVBoxLayout>
+#include <QWheelEvent>
 
 // KF
 #include <KColorScheme>
@@ -241,6 +242,7 @@ TerminalDisplay::TerminalDisplay(QWidget *parent)
         requestMoveToNewTab(this);
     });
     connect(_scrollBar, &QScrollBar::sliderMoved, this, &Konsole::TerminalDisplay::viewScrolledByUser);
+    connect(_scrollBar, &TerminalScrollBar::alternateScrollingChanged, this, &Konsole::TerminalDisplay::updateTouchScrollGrab);
 
     _hoverLinkIndicator = new QLabel(this);
     _hoverLinkIndicator->setStyleSheet(QStringLiteral("background-color:palette(window); padding: 2px;"));
@@ -288,6 +290,8 @@ TerminalDisplay::TerminalDisplay(QWidget *parent)
     prop.setScrollMetric(QScrollerProperties::DragStartDistance, 0.0);
     QScroller::scroller(this)->setScrollerProperties(prop);
     QScroller::scroller(this)->grabGesture(this);
+    _touchScrollGrabbed = true;
+    updateTouchScrollGrab();
 
     // Add the stretch item once, the KMessageWidgets are inserted at index 0.
     _verticalLayout->addWidget(_headerBar);
@@ -1321,6 +1325,10 @@ inline int mouseButton(int button, Qt::KeyboardModifiers modifiers)
 
 void TerminalDisplay::mousePressEvent(QMouseEvent *ev)
 {
+    if (handleTouchScrollMouseEvent(ev)) {
+        return;
+    }
+
     if (!contentsRect().contains(ev->pos())) {
         return;
     }
@@ -1436,6 +1444,10 @@ QSharedPointer<HotSpot> TerminalDisplay::filterActions(const QPoint &position)
 
 void TerminalDisplay::mouseMoveEvent(QMouseEvent *ev)
 {
+    if (handleTouchScrollMouseEvent(ev)) {
+        return;
+    }
+
     if (QScroller::scroller(this)->state() != QScroller::Inactive) {
         // Touchscreen is handled by scrollEvent()
         return;
@@ -1711,6 +1723,10 @@ void TerminalDisplay::extendSelection(const QPoint &position)
 
 void TerminalDisplay::mouseReleaseEvent(QMouseEvent *ev)
 {
+    if (handleTouchScrollMouseEvent(ev)) {
+        return;
+    }
+
     if (_screenWindow.isNull()) {
         return;
     }
@@ -2330,15 +2346,183 @@ void TerminalDisplay::setWordCharacters(const QString &wc)
     _wordCharacters = wc;
 }
 
+void TerminalDisplay::updateTouchScrollGrab()
+{
+    // When the terminal program handles scrolling itself (mouse tracking
+    // enabled, e.g. TUI apps in the alternate screen), keep QScroller away
+    // from touch input entirely: ungrab the flick gesture so touch events
+    // are delivered as synthesized mouse events and reach the application
+    // as wheel events through wheelEvent(). Guarding only
+    // scrollPrepareEvent() is not enough because QScroller stays in the
+    // Scrolling/Dragging state across gestures and never re-sends
+    // QScrollPrepareEvent.
+    // DECSET 1007 (alternate scrolling, used by less) also delegates
+    // scrolling to the terminal program, although it does not enable mouse
+    // tracking; include it in the bypass condition.
+    if (usesMouseTracking() || _scrollBar->alternateScrolling()) {
+        _touchScrollGrabbed = false;
+        QScroller::scroller(this)->stop();
+        QScroller::ungrabGesture(this);
+    } else {
+        // QScroller::grabbedGesture() intentionally keeps returning the old
+        // gesture id after ungrabGesture(), so it cannot tell whether this
+        // widget is currently subscribed. Remember the subscription ourselves.
+        _touchScrollGrabbed = true;
+        QScroller::scroller(this)->grabGesture(this);
+    }
+}
+
+void TerminalDisplay::resetTouchScrollState()
+{
+    _touchScrollPending = false;
+    _touchScrollActive = false;
+    _touchScrollReplayed = false;
+}
+
+void TerminalDisplay::replayTouchMouseEvent(QMouseEvent *ev, QEvent::Type type, Qt::MouseButtons buttons)
+{
+    // Re-deliver a deferred touch event as an ordinary mouse event so the
+    // regular press/drag/release handling (clicks, hot spots, selection,
+    // mouse tracking reports) runs unchanged. The source is cleared so
+    // handleTouchScrollMouseEvent() does not intercept the replayed event.
+    QMouseEvent replayed(type,
+                         ev->position(),
+                         ev->scenePosition(),
+                         ev->globalPosition(),
+                         type == QEvent::MouseButtonRelease ? Qt::NoButton : Qt::LeftButton,
+                         buttons,
+                         ev->modifiers(),
+                         Qt::MouseEventNotSynthesized,
+                         static_cast<const QPointingDevice *>(ev->device()));
+    QApplication::sendEvent(this, &replayed);
+}
+
+void TerminalDisplay::sendTouchScrollWheel(const QPointF &pos, int dy, const QMouseEvent *ev)
+{
+    if (_readOnly || !_sessionController || _sessionController->session().isNull()) {
+        return;
+    }
+
+    // One terminal line per font line of finger travel, expressed both as a
+    // pixel delta (consumed by the alternate-scrolling path) and as an angle
+    // delta (consumed by the mouse-tracking path, which reports SGR wheel
+    // buttons in 120-unit steps).
+    const int lineHeight = qMax(1, static_cast<int>(_terminalFont->fontHeight() * qApp->devicePixelRatio()));
+    const int angle = qRound(dy * ScrollState::DEFAULT_ANGLE_SCROLL_LINE / qreal(lineHeight));
+
+    QWheelEvent wheel(pos,
+                      mapToGlobal(pos.toPoint()),
+                      QPoint(0, dy),
+                      QPoint(0, angle),
+                      Qt::NoButton,
+                      ev->modifiers(),
+                      Qt::NoScrollPhase,
+                      false,
+                      Qt::MouseEventNotSynthesized,
+                      static_cast<const QPointingDevice *>(ev->device()));
+    QApplication::sendEvent(this, &wheel);
+}
+
+bool TerminalDisplay::handleTouchScrollMouseEvent(QMouseEvent *ev)
+{
+    // Only Qt-synthesized mouse events coming from a touchscreen are
+    // translated; real mice and touchpads keep their existing behaviour.
+    const bool fromTouchScreen = ev->source() == Qt::MouseEventSynthesizedByQt && ev->device()
+        && ev->device()->type() == QInputDevice::DeviceType::TouchScreen;
+    if (!fromTouchScreen) {
+        return false;
+    }
+
+    // Without mouse tracking or alternate scrolling QScroller owns touch
+    // input and scrolls the scrollback, so there is nothing to translate.
+    // Shift is Konsole's escape hatch for local selection, so leave those
+    // gestures alone as well.
+    if ((!usesMouseTracking() && !_scrollBar->alternateScrolling()) || ev->modifiers().testFlag(Qt::ShiftModifier)) {
+        resetTouchScrollState();
+        return false;
+    }
+
+    const QPointF pos = ev->position();
+
+    switch (ev->type()) {
+    case QEvent::MouseButtonPress:
+        if (ev->button() != Qt::LeftButton) {
+            return false;
+        }
+        // Defer the press: it becomes a scroll, a click or a drag depending
+        // on what the finger does next.
+        resetTouchScrollState();
+        _touchScrollPending = true;
+        _touchScrollOrigin = pos;
+        _touchScrollLast = pos;
+        return true;
+
+    case QEvent::MouseMove: {
+        if (_touchScrollReplayed) {
+            return false;
+        }
+        if (!_touchScrollPending && !_touchScrollActive) {
+            return false;
+        }
+        if (!_touchScrollActive) {
+            const QPointF total = pos - _touchScrollOrigin;
+            if (total.manhattanLength() < QApplication::startDragDistance()) {
+                return true;
+            }
+            if (qAbs(total.y()) < qAbs(total.x())) {
+                // Horizontal drag: hand the gesture back to normal handling.
+                _touchScrollPending = false;
+                _touchScrollReplayed = true;
+                replayTouchMouseEvent(ev, QEvent::MouseButtonPress, Qt::LeftButton);
+                return false;
+            }
+            _touchScrollPending = false;
+            _touchScrollActive = true;
+        }
+        const int dy = qRound(pos.y() - _touchScrollLast.y());
+        _touchScrollLast = pos;
+        if (dy != 0) {
+            sendTouchScrollWheel(pos, dy, ev);
+        }
+        return true;
+    }
+
+    case QEvent::MouseButtonRelease: {
+        if (_touchScrollReplayed) {
+            resetTouchScrollState();
+            return false;
+        }
+        if (!_touchScrollPending && !_touchScrollActive) {
+            return false;
+        }
+        const bool scrolled = _touchScrollActive;
+        resetTouchScrollState();
+        if (scrolled) {
+            return true;
+        }
+        // Tap: deliver press and release so clicks, hot spots and mouse
+        // tracking reports still work with touch.
+        replayTouchMouseEvent(ev, QEvent::MouseButtonPress, Qt::LeftButton);
+        replayTouchMouseEvent(ev, QEvent::MouseButtonRelease, Qt::NoButton);
+        return true;
+    }
+
+    default:
+        return false;
+    }
+}
+
 void TerminalDisplay::setUsesMouseTracking(bool on)
 {
     _usesMouseTracking = on;
+    updateTouchScrollGrab();
     resetCursor();
 }
 
 void TerminalDisplay::setAllowMouseTracking(bool allow)
 {
     _allowMouseTracking = allow;
+    updateTouchScrollGrab();
     resetCursor();
 }
 
