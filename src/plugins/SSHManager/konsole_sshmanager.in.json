@@ -49,6 +49,7 @@
         "Name[tr]": "SSH Yöneticisi",
         "Name[ug]": "SSH باشقۇرغۇچ",
         "Name[uk]": "Керування SSH",
+        "Name[uz]": "SSH menejeri",
         "Name[zh_CN]": "SSH 管理器",
         "Name[zh_TW]": "SSH 管理程式",
         "Version": "@RELEASE_SERVICE_VERSION@"
