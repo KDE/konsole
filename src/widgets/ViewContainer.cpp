@@ -642,7 +642,10 @@ void TabbedViewContainer::setTabActivity(int index, bool activity)
     auto controller = viewSplitterAt(index)->activeTerminalDisplay()->sessionController();
     auto session = controller->session();
     QColor activityColor = session->activityColor();
-    if (activityColor == QColor::Invalid) {
+    // The "None" entry of the activity color combo is a valid but fully
+    // transparent color; treat it like "not set", otherwise the tab text
+    // becomes invisible while the tab is marked as active.
+    if (!activityColor.isValid() || activityColor.alpha() == 0) {
         const QPalette &palette = tabBar()->palette();
         KColorScheme colorScheme(palette.currentColorGroup());
         const QColor colorSchemeActive = colorScheme.foreground(KColorScheme::ActiveText).color();
