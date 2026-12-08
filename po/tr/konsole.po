@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:15+0000\n"
-"PO-Revision-Date: 2026-12-05 20:57+0300\n"
+"PO-Revision-Date: 2026-12-07 17:40+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1685,7 +1685,7 @@ msgstr "SSH Yapılandırmalarını Sil"
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:284
 #, kde-format
 msgid "Imported SSH Profile <br/> Some settings are read only."
-msgstr "SSH profili içe aktarıldı<br/>Bazı ayarlar saltokunur."
+msgstr "SSH profili içe aktarıldı<br/>Bazı ayarlar salt okunur."
 
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:381
 #, kde-format
@@ -1982,7 +1982,7 @@ msgctxt ""
 "@label:textbox added to the name of the built-in profile, to point out it's "
 "read-only"
 msgid " [Read-only]"
-msgstr " [Saltokunur]"
+msgstr " [Salt Okunur]"
 
 #: profile/ProfileModel.cpp:86
 #, kde-format
@@ -2392,7 +2392,7 @@ msgstr "Fare Takibine İzin Ver"
 #, kde-format
 msgctxt "@item:inmenu A read only (locked) session"
 msgid "Read-Only"
-msgstr "Saltokunur"
+msgstr "Salt Okunur"
 
 #: session/SessionController.cpp:870
 #, kde-format
@@ -3161,7 +3161,7 @@ msgstr "&Yeni…"
 msgid ""
 "Edit the selected profile (this button is disabled for read-only profiles)"
 msgstr ""
-"Seçili profili düzenle (bu düğme saltokunur profiller için devre dışıdır)"
+"Seçili profili düzenle (bu düğme salt okunur profiller için devre dışıdır)"
 
 #. i18n: ectx: property (text), widget (QPushButton, editProfileButton)
 #: settings/ProfileSettings.ui:67
@@ -3644,7 +3644,7 @@ msgstr ""
 #: terminalDisplay/TerminalDisplay.cpp:2806
 #, kde-format
 msgid "This terminal is read-only."
-msgstr "Bu uçbirim saltokunurdur."
+msgstr "Bu uçbirim salt okunurdur."
 
 #: terminalDisplay/TerminalDisplay.cpp:3212
 #, kde-format

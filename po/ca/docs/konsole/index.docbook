@@ -731,7 +731,7 @@
 <listitem
 ><para
 ><guilabel
->Caràcters dels alfabets bràmics</guilabel
+>Caràcters de les escriptures bràmiques</guilabel
 >: agrupa els caràcters bràmics com s'ha descrit anteriorment. Sense aquesta opció (depenent de la lletra) algunes paraules poden no estar connectades com caldria. Amb aquesta opció activada, els caràcters bràmics poden aparèixer fora de posició. P. ex. el tercer caràcter de la segona línia podria no aparèixer directament sota el tercer caràcter de la primera línia. </para
 ></listitem>
 

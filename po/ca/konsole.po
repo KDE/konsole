@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:15+0000\n"
-"PO-Revision-Date: 2026-11-20 16:41+0100\n"
+"PO-Revision-Date: 2026-12-07 20:51+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -4582,14 +4582,15 @@ msgstr "Caràcters de lligadures de codificació"
 #: widgets/EditProfileAppearancePage.ui:988
 #, kde-format
 msgid "Render words of Brahmic scripts characters together"
-msgstr "Representa juntes les paraules de caràcters dels alfabets bràmics"
+msgstr ""
+"Representa juntes les paraules de caràcters de les escriptures bràmiques"
 
 # skip-rule: kct-script
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeBrahmic)
 #: widgets/EditProfileAppearancePage.ui:991
 #, kde-format
 msgid "Brahmic scripts characters"
-msgstr "Caràcters dels alfabets bràmics"
+msgstr "Caràcters de les escriptures bràmiques"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, fontHinting)
 #: widgets/EditProfileAppearancePage.ui:1004
