@@ -379,7 +379,7 @@
 > seçeneğini seçin. Seçili metin uyumlu uygulamalara da sürüklenip bırakılabilir. &Ctrl; düğmesini basılı tutun ve seçili metni istediğiniz konuma sürükleyin.</para>
 
 <para
->Normalde yenisatır karakterleri her seçili satırın sonuna eklenir. Bu, kaynak kodunu kesip yapıştırmak veya belirli bir komutun çıktısı için en iyisidir. Sıradan metinlerde satır sonları çoğu zaman önemli değildir. Ancak metnin başka bir uygulamaya yapıştırıldığında kendiliğinden yeniden biçimlendirilecek bir karakter akışı olması tercih edilebilir. Metin akışı kipinde seçim yapmak için normal bir biçimde seçerken &Ctrl; düğmesini basılı tutun.</para>
+>Normalde yeni satır karakterleri her seçili satırın sonuna eklenir. Bu, kaynak kodunu kesip yapıştırmak veya belirli bir komutun çıktısı için en iyisidir. Sıradan metinlerde satır sonları çoğu zaman önemli değildir. Ancak metnin başka bir uygulamaya yapıştırıldığında kendiliğinden yeniden biçimlendirilecek bir karakter akışı olması tercih edilebilir. Metin akışı kipinde seçim yapmak için normal bir biçimde seçerken &Ctrl; düğmesini basılı tutun.</para>
 
 <para
 >&Ctrl; ve &Alt; düğmelerine &LMB; ile birlikte basmak, metni sütunlar halinde seçer. </para>
@@ -1941,13 +1941,13 @@ Various search improvements
 ><guimenu
 >Görünüm</guimenu
 ><guimenuitem
->Saltokunur</guimenuitem
+>Salt Okunur</guimenuitem
 ></menuchoice
 ></term>
 <listitem
 ><para
 ><action
->Oturumu saltokunur olarak değiştirir: Hiçbir girdi kabul edilmez, sürükle ve bırak devre dışı bırakılır. </action
+>Oturumu salt okunur olarak değiştirir: Hiçbir girdi kabul edilmez, sürükle ve bırak devre dışı bırakılır. </action
 ></para
 ></listitem>
 </varlistentry>
@@ -3462,11 +3462,11 @@ Boşluk+Kontrol
 <para
 >Bu kip ayarlıysa klavyedeki <keycap
 >Dönüş</keycap
-> (Giriş) düğmesi hem Satırbaşı "\r" hem de Yenisatır "\n" denetim karakterlerini gönderecektir.</para>
+> (Giriş) düğmesi, hem satır başı “\r” hem de yeni satır “\n” denetim karakterlerini gönderecektir.</para>
 <para
 >Bu kip ayarlıysa <keycap
 >Dönüş</keycap
-> düğmesi yalnızca bir Satırbaşı "\r" gönderecektir.</para>
+> düğmesi yalnızca bir satır başı “\r” gönderecektir.</para>
 <para
 >Aynısı numara düğmeleri takımındaki <keycap
 >Giriş</keycap
@@ -3564,11 +3564,11 @@ Boşluk+Kontrol
 ></listitem>
 <listitem
 ><para
->\r : Satırbaşı</para
+>\r : Satır başı</para
 ></listitem>
 <listitem
 ><para
->\n : Yenisatır</para
+>\n : Yeni satır</para
 ></listitem>
 <listitem
 ><para
