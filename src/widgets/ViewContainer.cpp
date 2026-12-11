@@ -87,7 +87,7 @@ TabbedViewContainer::TabbedViewContainer(ViewManager *connectedViewManager, QWid
     _newTabButton->setToolTip(i18nc("@info:tooltip", "Open a new tab"));
     connect(_newTabButton, &QToolButton::clicked, this, &TabbedViewContainer::newViewRequest);
 
-    _searchTabsButton->setIcon(QIcon::fromTheme(QStringLiteral("quickopen")));
+    _searchTabsButton->setIcon(QIcon::fromTheme(QStringLiteral("go-down")));
     _searchTabsButton->setAutoRaise(true);
     _searchTabsButton->setToolTip(i18nc("@info:tooltip", "Search Tabs"));
     connect(_searchTabsButton, &QToolButton::clicked, this, &TabbedViewContainer::searchTabs);
