@@ -267,7 +267,6 @@ target_link_libraries(konsoleprivate
         KF6::WindowSystem
         Qt::Multimedia
         Qt::PrintSupport
-        Qt::Xml
         ICU::uc
         ICU::i18n
 )
