@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:15+0000\n"
+"POT-Creation-Date: 2026-12-16 01:08+0000\n"
 "PO-Revision-Date: 2010-01-29 22:59+0100\n"
 "Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -6532,14 +6532,14 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "За&твори ливче"
 
-#: widgets/ViewContainer.cpp:990 widgets/ViewContainer.cpp:999
+#: widgets/ViewContainer.cpp:993 widgets/ViewContainer.cpp:1002
 #, fuzzy, kde-format
 #| msgid "Maintainer"
 msgctxt "As in Distrobox, Toolbox, Kapsule etc."
 msgid "Container"
 msgstr "Одржувач"
 
-#: widgets/ViewContainer.cpp:1009
+#: widgets/ViewContainer.cpp:1012
 #, kde-format
 msgctxt ""
 "%1 is the type of container (e.g. Distrobox, Toolbox, Kapsule etc.), %2 its "
