@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-11-16 07:30+0200\n"
+"PO-Revision-Date: 2026-12-19 09:39+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -3685,7 +3685,7 @@ msgstr "Этот терминал открыт только для чтения.
 #: terminalDisplay/TerminalDisplay.cpp:3212
 #, kde-format
 msgid "Change &Directory To"
-msgstr "Сменить рабочий &каталог на"
+msgstr "Перейти в эту &папку"
 
 #: terminalDisplay/TerminalDisplay.cpp:3247
 #, kde-format
