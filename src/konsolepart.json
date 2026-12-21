@@ -49,6 +49,7 @@
         "Description[tr]": "Komut satırı erişimi",
         "Description[ug]": "بۇيرۇق قۇرى زىيارىتى",
         "Description[uk]": "Доступ до командного рядка",
+        "Description[uz]": "Buyruq satriga kiriş",
         "Description[zh_CN]": "命令行访问",
         "Description[zh_TW]": "指令列",
         "Icon": "utilities-terminal",
@@ -100,6 +101,7 @@
         "Name[tr]": "Uçbirim Öykünücüsü",
         "Name[ug]": "تېرمىنال تەقلىدلەشتۈرگۈچ",
         "Name[uk]": "Емулятор термінала",
+        "Name[uz]": "Terminal emulyatori",
         "Name[zh_CN]": "终端模拟器",
         "Name[zh_TW]": "終端機模擬器",
         "ServiceTypes": [
