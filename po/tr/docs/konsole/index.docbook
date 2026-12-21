@@ -388,7 +388,7 @@
 >Bir sözcüğü seçmek için &LMB; ile çift tıklayın; bir satırın tamamını seçmek için üç kez tıklayın.</para>
 
 <para
->İmleme sırasında metin alanının üst veya alt kenarına dokunulursa &konsole; yukarı veya aşağı sarar ve geçmiş arabelleğindeki metin görünmeyi sürdürür. Fare hareket etmeyi bıraktığında sarma da durur.</para>
+>İmleme sırasında metin alanının üst veya alt kenarına dokunulursa &konsole; yukarı veya aşağı sarar ve geçmiş ara belleğindeki metin görünmeyi sürdürür. Fare hareket etmeyi bıraktığında sarma da durur.</para>
 
 <para
 >Fare serbest bırakıldıktan sonra &konsole;, imli alanı ters tutarak panodaki metni görünür tutmaya çalışır. Pano içeriği değiştiğinde, imli alandaki metin değiştirildiğinde veya &LMB; ile tıklandığında imli alan normale döner.</para>
@@ -3257,7 +3257,7 @@ Various search improvements
 <title
 >Giriş</title>
 <para
->&konsole;, düğme kombinasyonlarını kabuğa veya kabukta çalışan etkileşimli programlara (genelde alternatif ekran arabelleğini kullanan programlar; örneğin, <application
+>&konsole;, düğme kombinasyonlarını kabuğa veya kabukta çalışan etkileşimli programlara (genelde alternatif ekran ara belleğini kullanan programlar; örneğin, <application
 >vim</application
 >, <application
 >less</application
@@ -3370,21 +3370,21 @@ Boşluk+Kontrol
 >AppScreen</term>
 <listitem>
 <para
->Bu kip ayarlanırsa düğme kombinasyonu yalnızca Alternatif Ekran arabelleğini kullanan etkileşimli programları etkiler</para>
+>Bu kip ayarlanırsa düğme kombinasyonu yalnızca Alternatif Ekran ara belleğini kullanan etkileşimli programları etkiler</para>
 <para
->Bu kip sıfırlanırsa düğme kombinasyonu yalnızca Normal Ekran arabelleğini kullanırken uçbirimi etkiler</para>
+>Bu kip sıfırlanırsa düğme kombinasyonu yalnızca Normal Ekran ara belleğini kullanırken uçbirimi etkiler</para>
 
 <note>
 <para
->&konsole; iki ekran arabelleğinden yararlanır:</para>
+>&konsole; iki ekran ara belleğinden yararlanır:</para>
 <itemizedlist>
 <listitem>
 <para
->Normal Ekran arabelleği (varsayılan): Önceki çıktı satırlarını görüntülemek için geçmişi görmenize olanak tanır; bu, genellikle komutları yürütmek için kullandığınız varsayılan arabellektir.</para>
+>Normal Ekran ara belleği (varsayılan): Önceki çıktı satırlarını görüntülemek için geçmişi görmenize olanak tanır; bu, genellikle komutları yürütmek için kullandığınız varsayılan ara bellektir.</para>
 </listitem>
 <listitem>
 <para
->Alternatif Ekran arabelleği: Etkileşimli bir program çalıştırdığınızda uçbirim bu arabelleğe geçer (&eg; <application
+>Alternatif Ekran ara belleği: Etkileşimli bir program çalıştırdığınızda uçbirim bu ara belleğe geçer (&eg; <application
 >less</application
 >, <application
 >vim</application
@@ -3518,27 +3518,27 @@ Boşluk+Kontrol
 <itemizedlist>
 <listitem
 ><para
->scrollUpLine : Kabuk geçmişi arabelleğinde bir satır yukarı sar</para
+>scrollUpLine : Kabuk geçmişi ara belleğinde bir satır yukarı sar</para
 ></listitem>
 <listitem
 ><para
->scrollUpPage : Kabuk geçmişi arabelleğinde bir sayfa yukarı sar</para
+>scrollUpPage : Kabuk geçmişi ara belleğinde bir sayfa yukarı sar</para
 ></listitem>
 <listitem
 ><para
->scrollDownLine : Kabuk geçmişi arabelleğinde bir satır aşağı sar</para
+>scrollDownLine : Kabuk geçmişi ara belleğinde bir satır aşağı sar</para
 ></listitem>
 <listitem
 ><para
->scrollDownPage : Kabuk geçmişi arabelleğinde bir sayfa aşağı sar</para
+>scrollDownPage : Kabuk geçmişi ara belleğinde bir sayfa aşağı sar</para
 ></listitem>
 <listitem
 ><para
->scrollUpToTop : Kabuk geçmişi arabelleğinin en üstüne sar</para
+>scrollUpToTop : Kabuk geçmişi ara belleğinin en üstüne sar</para
 ></listitem>
 <listitem
 ><para
->scrollDownToBottom : Kabuk geçmişi arabelleğinin en altına sar</para
+>scrollDownToBottom : Kabuk geçmişi ara belleğinin en altına sar</para
 ></listitem>
 </itemizedlist>
 
