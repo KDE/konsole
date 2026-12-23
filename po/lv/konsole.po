@@ -7,13 +7,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2025-06-21 13:10+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -163,41 +164,37 @@ msgstr "Palaist atsevišķā procesā"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the menubar, overriding the default setting"
-msgstr "Rādīt izvēļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Rādīt izvēļņu joslu, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:67
 #, kde-format
 msgctxt "@info:shell"
 msgid "Hide the menubar, overriding the default setting"
-msgstr "Slēpt izvēļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Slēpt izvēļņu joslu, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:68
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Show the tabbar, overriding the default setting"
+#, kde-format
 msgctxt "@info:shell"
 msgid "Show all the toolbars, overriding the default setting"
-msgstr "Rādīt ciļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Rādīt visas rīkjoslas, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:69
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "Hide the tabbar, overriding the default setting"
+#, kde-format
 msgctxt "@info:shell"
 msgid "Hide all the toolbars, overriding the default setting"
-msgstr "Slēpt ciļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Slēpt visas rīkjoslas, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:70
 #, kde-format
 msgctxt "@info:shell"
 msgid "Show the tabbar, overriding the default setting"
-msgstr "Rādīt ciļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Rādīt ciļņu joslu, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:71
 #, kde-format
 msgctxt "@info:shell"
 msgid "Hide the tabbar, overriding the default setting"
-msgstr "Slēpt ciļņu joslu, pārrakstot noklusējuma iestatījumus"
+msgstr "Slēpt ciļņu joslu, pārdefinējot noklusējuma iestatījumu"
 
 #: Application.cpp:72
 #, kde-format
@@ -236,8 +233,8 @@ msgid ""
 "Command to execute. This option will catch all following arguments, so use "
 "it as the last option."
 msgstr ""
-"Izpildāmā komanda. Šī opcijas ievēros visus sekojošos parametrus, tāpēc "
-"lietojiet kā pēdējo opciju."
+"Izpildāmā komanda. Šī opcija uztvers visus turpmākos argumentus, tāpēc "
+"izmantojiet to kā pēdējo opciju."
 
 #: Application.cpp:81
 #, kde-format
@@ -246,8 +243,8 @@ msgid ""
 "Force re-using the existing instance even if it breaks functionality, e. g. "
 "--new-tab. Mostly for debugging."
 msgstr ""
-"Piespiest atkārtoti izmantot eksistējošu instanci pat tad, ja tas salauž "
-"funkcionalitāti, piemēram, „--new-tab“. Parasti izmantojam atkļūdošanai."
+"Piespiest atkārtoti izmantot esošo instanci pat tad, ja tas bojā "
+"funkcionalitāti, piemēram, „--new-tab“. Galvenokārt atkļūdošanai."
 
 #: Application.cpp:88
 #, kde-format
@@ -460,14 +457,14 @@ msgid ""
 "The background transparency setting will not be used because your desktop "
 "does not appear to support transparent windows."
 msgstr ""
-"Neizmantos fona caurspīdīguma iestatījumu, jo dators neatbalsta caurspīdīgus "
-"logus."
+"Fona caurspīdīguma iestatījums netiks izmantots, jo izskatās, ka jūsu "
+"darbvirsma neatbalsta caurspīdīgus logus."
 
 #: colorscheme/ColorSchemeEditor.cpp:188
 #, kde-format
 msgctxt "@title:window"
 msgid "Select wallpaper image file"
-msgstr "Izvēlieties tapetes attēla datni"
+msgstr "Izvēlieties fona attēla datni"
 
 #: colorscheme/ColorSchemeEditor.cpp:190
 #, kde-format
@@ -497,7 +494,7 @@ msgstr "Spiediet, lai izvēlētos krāsu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Click to choose intense color"
-msgstr "Spiediet, lai izvēlētos intensīvo krāsu"
+msgstr "Noklikšķiniet, lai izvēlētos spilgto krāsu"
 
 #: colorscheme/ColorSchemeEditor.cpp:393
 #, kde-format
@@ -521,11 +518,11 @@ msgid ""
 "settings.\n"
 "To see any effect, set colors with saturation value greater than 0."
 msgstr ""
-"Noklusētās priekšplāna un fona nokrāsas un piesātinājuma vērtības pēc "
-"noklusējuma ir nejaušas. Dažas krāsu shēmas var izvēlēties atšķirīgu "
+"Noklusējuma priekšplāna un fona krāsu nokrāsas un piesātinājuma vērtības pēc "
+"noklusējuma ir nejaušas. Dažas krāsu shēmas var izmantot atšķirīgus "
 "nejaušības iestatījumus.\n"
-"Lai redzētu jebkādu efektu iestatiet krāsas ar piesātinājuma vērtībām virs "
-"nulles."
+"Lai redzētu jebkādu efektu, iestatiet krāsas ar piesātinājuma vērtību, kas "
+"lielāka par 0."
 
 #. i18n: ectx: property (text), widget (QCheckBox, randomizedBackgroundCheck)
 #: colorscheme/ColorSchemeEditor.ui:53
@@ -537,7 +534,7 @@ msgstr "Katras sesijas krāsas iestatīt pēc nejaušības principa"
 #: colorscheme/ColorSchemeEditor.ui:60
 #, kde-format
 msgid "Blur background"
-msgstr "Izpludināt fonu"
+msgstr "Aizmiglot fonu"
 
 #. i18n: ectx: property (text), widget (QLabel, transparencyLabel)
 #: colorscheme/ColorSchemeEditor.ui:69
@@ -556,7 +553,7 @@ msgstr "Procenti"
 #: colorscheme/ColorSchemeEditor.ui:103
 #, kde-format
 msgid "Wallpaper transparency:"
-msgstr "Tapetes caurspīdīgums:"
+msgstr "Fona attēla caurspīdīgums:"
 
 #. i18n: ectx: property (text), widget (QLabel, wallpaperLabel)
 #: colorscheme/ColorSchemeEditor.ui:137
@@ -589,13 +586,13 @@ msgstr "..."
 #: colorscheme/ColorSchemeEditor.ui:165
 #, kde-format
 msgid "Wallpaper scaling:"
-msgstr "Tapetes mērogs:"
+msgstr "Fona attēla mērogošana:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, wallpaperScalingType)
 #: colorscheme/ColorSchemeEditor.ui:173
 #, kde-format
 msgid "Tile"
-msgstr "Flīzēt"
+msgstr "Mozaīka"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, wallpaperScalingType)
 #: colorscheme/ColorSchemeEditor.ui:178
@@ -625,7 +622,7 @@ msgstr "Bez mērogošanas"
 #: colorscheme/ColorSchemeEditor.ui:205
 #, kde-format
 msgid "Wallpaper flip:"
-msgstr "Tapetes apmešana:"
+msgstr "Fona attēla apmešana:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, wallpaperFlipType)
 #: colorscheme/ColorSchemeEditor.ui:213
@@ -673,7 +670,7 @@ msgstr "Vertikālais enkurs:"
 #: colorscheme/ColorSchemeEditor.ui:303
 #, kde-format
 msgid "Top"
-msgstr "Pie augša"
+msgstr "Augšā"
 
 #: colorscheme/ColorSchemeViewDelegate.cpp:52
 #, kde-format
@@ -681,46 +678,42 @@ msgid "AaZz09..."
 msgstr "AaZz09..."
 
 #: containers/ContainerList.cpp:78
-#, fuzzy, kde-format
-#| msgid "Host: %1"
+#, kde-format
 msgctxt "@title:group section header in new-tab menu"
 msgid "Host"
-msgstr "Saimniekdators: „%1“"
+msgstr "Resursdators"
 
 #: containers/ContainerRegistry.cpp:43
 #, kde-format
 msgid ""
 "Container support is not available when Konsole is running inside Flatpak."
 msgstr ""
+"Konteineru atbalsts nav pieejams, ja „Konsole“ darbojas „Flatpak“ vidē."
 
 #: containers/DistroboxDetector.cpp:124
 #, kde-format
 msgid "Distrobox"
-msgstr ""
+msgstr "Distrobox"
 
 #: containers/KapsuleDetector.cpp:36
 #, kde-format
 msgid "Kapsule"
-msgstr ""
+msgstr "Kapsule"
 
 #: containers/KapsuleDetector.cpp:61 containers/KapsuleDetector.cpp:64
-#, fuzzy, kde-format
-#| msgctxt "@action Shortcut entry"
-#| msgid "Next View Container"
+#, kde-format
 msgid "Kapsule Container"
-msgstr "Nākamais skata ietvars"
+msgstr "„Kapsule“ konteiners"
 
 #: containers/KapsuleDetector.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox added to the name of the current default profile"
-#| msgid " [Default]"
+#, kde-format
 msgid " [default]"
 msgstr " [noklusējums]"
 
 #: containers/ToolboxDetector.cpp:89
 #, kde-format
 msgid "Toolbox"
-msgstr ""
+msgstr "Toolbox"
 
 #: CopyInputDialog.cpp:30
 #, kde-format
@@ -744,15 +737,13 @@ msgstr "Atlasīt visu"
 #: CopyInputDialog.ui:53
 #, kde-format
 msgid "Deselect All"
-msgstr "Neatlasīt neko"
+msgstr "Noņemt atlasi"
 
 #: filterHotSpots/ColorFilterHotSpot.cpp:85
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox Column header text for the actual colors"
-#| msgid "Color"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Color"
-msgstr "Krāsa"
+msgstr "Kopēt krāsu"
 
 #: filterHotSpots/ColorFilterHotSpot.cpp:148
 #, kde-format
@@ -778,9 +769,8 @@ msgid ""
 "Could not open file with the text editor specified in the profile settings;\n"
 "it will be opened with the system default editor."
 msgstr ""
-"Nevarēja atvērt datni ar profila iestatījumos norādīto noklusējuma teksta "
-"redaktoru.\n"
-"„Konsole“ to atvērs ar sistēmas noklusēto teksta redaktoru."
+"Nevarēja atvērt datni ar profila iestatījumos norādīto teksta redaktoru;\n"
+"tā tiks atvērta ar sistēmas noklusējuma redaktoru."
 
 #: filterHotSpots/FileFilterHotspot.cpp:175
 #, kde-format
@@ -822,10 +812,9 @@ msgid ""
 "equal width (monospace). Any non monospaced font may cause display issues. "
 "This should not be necessary except in rare cases."
 msgstr ""
-"Jau pēc noklusējuma termināļa programmai ir nepieciešami fonti ar vienādu "
-"rakstzīmju platumu („monospace“). Fonti, kuru rakstzīmes ir dažāda platuma, "
-"var radīt atveidošanas problēmas. Tam nav jābūt obligāti, izņemot retus "
-"gadījumus."
+"Pēc savas būtības termināļa programmai ir nepieciešami fonti ar vienāda "
+"platuma rakstzīmēm (monospace). Jebkurš fonts, kas nav vienplatuma, var "
+"radīt attēlošanas problēmas. Tas nav jādara, izņemot retus gadījumus."
 
 #: HistorySizeDialog.cpp:25
 #, kde-format
@@ -837,7 +826,7 @@ msgstr "Pielāgot ritināšanas atmiņu"
 #, kde-format
 msgctxt "@info:status"
 msgid "Any adjustments are only temporary to this session."
-msgstr "Jebkurš pielāgojums ir tikai pagaidu šai sesijai"
+msgstr "Jebkurš pielāgojums ir tikai pagaidu un attiecas tikai uz šo sesiju."
 
 #: KeyBindingEditor.cpp:54
 #, kde-format
@@ -921,12 +910,10 @@ msgid "Terminal emulator"
 msgstr "Termināļa emulators"
 
 #: main.cpp:177
-#, fuzzy, kde-format
-#| msgctxt "@info:credit"
-#| msgid "(c) 1997-2022, The Konsole Developers"
+#, kde-format
 msgctxt "@info:credit"
 msgid "© 1997–%1, The Konsole Developers"
-msgstr "(c) 1997–2022, „Konsole“ izstrādātāji"
+msgstr "© 1997–%1, „Konsole“ izstrādātāji"
 
 #: main.cpp:353
 #, kde-format
@@ -974,7 +961,7 @@ msgstr "Ahmad Samir"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Major refactoring, bug fixes and major improvements"
-msgstr "Lielā pārstrukturēšana, kļūdu labojumi un vispārīgi uzlabojumi"
+msgstr "Liela pārstrukturēšana, kļūdu labojumi un lieli uzlabojumi"
 
 #: main.cpp:365
 #, kde-format
@@ -1313,9 +1300,9 @@ msgctxt "@info"
 msgid "There is a process running in this window. Do you still want to quit?"
 msgid_plural ""
 "There are %1 processes running in this window. Do you still want to quit?"
-msgstr[0] "Šajā logā ir palaists %1 process. Vai tiešām vēlaties iziet?"
-msgstr[1] "Šajā logā ir palaisti %1 procesi. Vai tiešām vēlaties iziet?"
-msgstr[2] "Šajā logā ir palaisti %1 procesi. Vai tiešām vēlaties iziet?"
+msgstr[0] "Šajā logā darbojas %1 process. Vai tiešām vēlaties iziet?"
+msgstr[1] "Šajā logā darbojas %1 procesi. Vai tiešām vēlaties iziet?"
+msgstr[2] "Šajā logā darbojas %1 procesu. Vai tiešām vēlaties iziet?"
 
 #: MainWindow.cpp:885 MainWindow.cpp:902 MainWindow.cpp:916
 #, kde-format
@@ -1339,7 +1326,7 @@ msgstr "Aizvērt aktīvo &cilni"
 #, kde-format
 msgctxt "@info"
 msgid "There are %1 open terminals in this window. Do you still want to quit?"
-msgstr "Šajā logā ir atvērti %1 termināļi. Vai tiešām vēlaties iziet?"
+msgstr "Atvērto termināļu skaits šajā logā: %1. Vai tiešām vēlaties iziet?"
 
 #: MainWindow.cpp:1067 Part.cpp:317
 #, kde-format
@@ -1351,7 +1338,7 @@ msgstr "Profili"
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: MainWindow.cpp:1097
 #, kde-format
@@ -1487,13 +1474,13 @@ msgstr "Parādīt ātro pieeju"
 #, kde-format
 msgid "No quick commands found. You can add one on Plugins -> Quick Commands"
 msgstr ""
-"Nav atrastas ātrās komandas. Varat tās pievienot, ejot „Spraudņi —> Ātrās "
-"komandas“"
+"Nav atrasta neviena ātrā komanda. Varat to pievienot sadaļā „Spraudņi —> "
+"Ātrās komandas“"
 
 #: plugins/QuickCommands/quickcommandsplugin.cpp:124
 #, kde-format
 msgid "Plugins - Quick Commands"
-msgstr "Spraudņi — Ātrāks komandas"
+msgstr "Spraudņi — Ātrās komandas"
 
 #: plugins/QuickCommands/quickcommandsplugin.cpp:140
 #, kde-format
@@ -1504,7 +1491,7 @@ msgstr "Parādīt ātrās komandas"
 #: plugins/QuickCommands/quickcommandswidget.cpp:177
 #, kde-format
 msgid "A duplicate item exists"
-msgstr "Pastāv vienādi ieraksti"
+msgstr "Jau pastāv vienāds ieraksts"
 
 #: plugins/QuickCommands/quickcommandswidget.cpp:183
 #, kde-format
@@ -1602,7 +1589,7 @@ msgstr "SSH konfigurācija"
 #: plugins/SSHManager/sshmanagermodel.cpp:103
 #, kde-format
 msgid "Host: %1"
-msgstr "Saimniekdators: „%1“"
+msgstr "Resursdators: „%1“"
 
 #: plugins/SSHManager/sshmanagerplugin.cpp:66
 #, kde-format
@@ -1623,8 +1610,8 @@ msgstr "Parādīt ātro piekļuvi SSH darbībām"
 #, kde-format
 msgid "No saved SSH config found. You can add one on Plugins -> SSH Manager"
 msgstr ""
-"Nav atrasta saglabāta SSH konfigurācija. Varat to pievienot, ejot uz "
-"„Spraudņi —> SSH pārvaldnieks“"
+"Nav atrasta saglabāta SSH konfigurācija. Varat to pievienot sadaļā „Spraudņi "
+"—> SSH pārvaldnieks“"
 
 #: plugins/SSHManager/sshmanagerplugin.cpp:146
 #, kde-format
@@ -1655,7 +1642,7 @@ msgstr "Kļūda, izdodot SSH komandu"
 msgid ""
 "Can't issue SSH command outside the shell application (eg, bash, zsh, sh)"
 msgstr ""
-"Nevar izdot SSH komandu ārpus čaulas programmas (t.i., „bash“, „zsh“, „sh“)"
+"Nevar izdot SSH komandu ārpus čaulas programmas (piem., „bash“, „zsh“, „sh“)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:69
@@ -1688,7 +1675,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete SSH Configurations"
-msgstr "Dzēst SSh konfigurāciju"
+msgstr "Dzēst SSH konfigurācijas"
 
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:284
 #, kde-format
@@ -1709,8 +1696,8 @@ msgstr "Trūkst nosaukuma"
 #, kde-format
 msgid "If Use Ssh Config is set, do not specify sshkey or username."
 msgstr ""
-"Ja ir iestatīts „Lietot SSH konfigurāciju“, neprecizējiet SSH atslēgu un "
-"lietotāja vārdu."
+"Ja ir iestatīts „Lietot SSH konfigurāciju“, nenorādiet SSH atslēgu un "
+"lietotājvārdu."
 
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:398
 #, kde-format
@@ -1740,7 +1727,7 @@ msgstr "Dzēst mapi un visu tās saturu"
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:435
 #, kde-format
 msgid "Double click to change the folder name."
-msgstr "Mainiet mapes nosaukumu ar dubulktklikšķi"
+msgstr "Lai mainītu mapes nosaukumu, veiciet dubultklikšķi."
 
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:442
 #, kde-format
@@ -1798,7 +1785,7 @@ msgstr "Saraksta ieraksta nosaukums"
 #: plugins/SSHManager/sshwidget.ui:99
 #, kde-format
 msgid "SSH Hostname"
-msgstr "SSH resursdators"
+msgstr "SSH resursdatora nosaukums"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, hostname)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, hostname)
@@ -1844,8 +1831,8 @@ msgid ""
 "If this is set, we don't rely on the SSH key set above, but on the "
 "configuration on ~/.ssh/config"
 msgstr ""
-"Ja ir iestatīta, nepaļaujamies uz augstāk norādīto SSH atslēgu, bet to, kas "
-"ir norādīta konfigurācijā: ~/.ssh/config"
+"Ja tas ir iestatīts, netiek izmantota iepriekš norādītā SSH atslēga, bet gan "
+"konfigurācija datnē ~/.ssh/config"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useSshConfig)
 #: plugins/SSHManager/sshwidget.ui:170
@@ -1887,7 +1874,7 @@ msgstr "Kārtības labad šis ieraksts atradīsies šajā mapē."
 #: plugins/SSHManager/sshwidget.ui:220
 #, kde-format
 msgid "Profile"
-msgstr "Jauns profils"
+msgstr "Profils"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, profile)
 #: plugins/SSHManager/sshwidget.ui:233
@@ -1960,13 +1947,13 @@ msgstr "Iebūvēts"
 #: profile/ProfileList.cpp:37 widgets/EditProfileDialog.cpp:578
 #, kde-format
 msgid "Default profile"
-msgstr "Noklusētais profils"
+msgstr "Noklusējuma profils"
 
 #: profile/ProfileManager.cpp:349
 #, kde-format
 msgctxt "New profile name, %1 is a number"
 msgid "Profile %1"
-msgstr "Profils „%1“"
+msgstr "Profils %1"
 
 #: profile/ProfileManager.cpp:363
 #, kde-format
@@ -2003,20 +1990,19 @@ msgstr " [noklusējums]"
 #, kde-format
 msgctxt "@label:textbox added to profile name when used for light system theme"
 msgid " [Light]"
-msgstr ""
+msgstr " [gaišs]"
 
 #: profile/ProfileModel.cpp:94
-#, fuzzy, kde-format
-#| msgid "Darken"
+#, kde-format
 msgctxt "@label:textbox added to profile name when used for dark system theme"
 msgid " [Dark]"
-msgstr "Aptumšot"
+msgstr " [tumšs]"
 
 #: profile/ProfileModel.cpp:110
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Built-in profile is always available"
-msgstr "Iebūvētais profils ir redzams vienmēr"
+msgstr "Iebūvētais profils ir pieejams vienmēr"
 
 #: profile/ProfileModel.cpp:122
 #, kde-format
@@ -2245,7 +2231,7 @@ msgstr "Aktivitāte „%1“ (sesija „%2“)"
 #: session/Session.cpp:2637
 #, kde-format
 msgid "Security sensitive DBus API is disabled in the settings."
-msgstr ""
+msgstr "Pret drošību jutīgā D-Bus API ir izslēgta iestatījumos."
 
 #: session/SessionController.cpp:144
 #, kde-format
@@ -2300,7 +2286,7 @@ msgstr "Sadalīt skatu augšējā/apakšējā"
 #: session/SessionController.cpp:708
 #, kde-format
 msgid "Copy except prompts"
-msgstr "Kopēt izņēmumu uzvednes"
+msgstr "Kopēt, izņemot uzvednes"
 
 #: session/SessionController.cpp:714
 #, kde-format
@@ -2310,12 +2296,12 @@ msgstr "Kopēt lietotāja ievadi"
 #: session/SessionController.cpp:720
 #, kde-format
 msgid "Copy command output"
-msgstr "Kopēt komandu izvadi"
+msgstr "Kopēt komandas izvadi"
 
 #: session/SessionController.cpp:735
 #, kde-format
 msgid "Paste Selection"
-msgstr "Ielīmēt izvēlēto"
+msgstr "Ielīmēt atlasi"
 
 #: session/SessionController.cpp:742
 #, kde-format
@@ -2370,7 +2356,7 @@ msgstr "Notīrīt ritināšanas atmiņu"
 #: session/SessionController.cpp:786
 #, kde-format
 msgid "Clear Scrollback and Reset"
-msgstr "Notīrīt ritināšanas atmiņu un atstatīt"
+msgstr "Notīrīt ritināšanas atmiņu un atiestatīt"
 
 #: session/SessionController.cpp:797
 #, kde-format
@@ -2407,7 +2393,7 @@ msgstr "Tikai lasāma"
 #: session/SessionController.cpp:870
 #, kde-format
 msgid "&Configure or Rename Tab..."
-msgstr "&Konfigurēt vai pārsaukt cilni..."
+msgstr "&Konfigurēt vai pārdēvēt cilni..."
 
 #: session/SessionController.cpp:876
 #, kde-format
@@ -2592,7 +2578,7 @@ msgstr "Atvērt pašreizējo mapi ar"
 #: session/SessionController.cpp:2231
 #, kde-format
 msgid "Save ZModem Download to..."
-msgstr "Saglabāt „ZModem“ lejupielādi..."
+msgstr "Saglabāt „ZModem“ lejupielādi uz..."
 
 #: session/SessionController.cpp:2241
 #, kde-format
@@ -2709,33 +2695,32 @@ msgstr "Pārvietot fokusu uz termināļiem, virs kuriem atrodas peles kursors"
 #: settings/GeneralSettings.ui:130 settings/konsole.kcfg:47
 #, kde-format
 msgid "Enable the security sensitive parts of the DBus API"
-msgstr ""
+msgstr "Ieslēgt pret drošību jutīgās D-Bus API daļas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ListenForZModemTerminalCodes)
 #: settings/GeneralSettings.ui:137
 #, kde-format
 msgid "Listen for ZModem terminal codes"
-msgstr ""
+msgstr "Klausīties „ZModem“ termināļa kodus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ForceNewTabs)
 #. i18n: ectx: label, entry (ForceNewTabs), group (KonsoleWindow)
 #: settings/GeneralSettings.ui:144 settings/konsole.kcfg:37
-#, fuzzy, kde-format
-#| msgid "Put new tabs:"
+#, kde-format
 msgid "Force new tabs"
-msgstr "Novietot jaunas cilnes:"
+msgstr "Vienmēr jaunas cilnes"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowProgressInTaskBar)
 #: settings/GeneralSettings.ui:151
 #, kde-format
 msgid "Show progress in taskbar"
-msgstr ""
+msgstr "Rādīt progresu uzdevumu joslā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SyncProfileWithSystemTheme)
 #: settings/GeneralSettings.ui:158
 #, kde-format
 msgid "Automatically switch profile based on system theme"
-msgstr ""
+msgstr "Automātiski pārslēgt profilu atbilstoši sistēmas motīvam"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: settings/GeneralSettings.ui:183
@@ -2795,7 +2780,7 @@ msgstr "Nosaka, vai meklēšana ir jāaptur vai jāsāk no sākuma"
 #: settings/GeneralSettings.ui:259
 #, kde-format
 msgid "No wrap"
-msgstr "Bez aplaušanas"
+msgstr "Neturpināt no sākuma"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: settings/GeneralSettings.ui:284
@@ -2819,7 +2804,7 @@ msgstr "Ieslēgt visus „Nejautāt atkal“ ziņojumus"
 #: settings/konsole.kcfg:18
 #, kde-format
 msgid "Show window title set by escape sequence on the titlebar"
-msgstr "Rāda loga virsrakstu, ko nosaka virsrakstjoslas iziešanas sekvence"
+msgstr "Rādīt virsrakstjoslā loga virsrakstu, ko iestata atsoļa secība"
 
 #. i18n: ectx: tooltip, entry (AllowMenuAccelerators), group (KonsoleWindow)
 #: settings/konsole.kcfg:23
@@ -2832,53 +2817,52 @@ msgstr ""
 #: settings/konsole.kcfg:27
 #, kde-format
 msgid "Use current window size on next startup"
-msgstr "Nākamajā palaišanās reizē izmantot pašreizējo loga izmēru"
+msgstr "Nākamajā palaišanas reizē izmantot pašreizējo loga izmēru"
 
 #. i18n: ectx: tooltip, entry (RememberWindowSize), group (KonsoleWindow)
 #: settings/konsole.kcfg:28
 #, kde-format
 msgid "The window size will be saved upon exiting Konsole"
-msgstr "Izejot no „Konsole“, sistēma saglabās loga izmēru"
+msgstr "Izejot no „Konsole“, tiks saglabāts loga izmērs"
 
 #. i18n: ectx: tooltip, entry (ForceNewTabs), group (KonsoleWindow)
 #: settings/konsole.kcfg:38
-#, fuzzy, kde-format
-#| msgid "When launching Konsole re-use existing process if possible"
+#, kde-format
 msgid ""
 "When launching Konsole create a new tab instead of creating new windows if "
 "possible"
 msgstr ""
-"Palaižot „Konsole“, ja iespējams, atkārtoti izmantot eksistējošos procesus"
+"Palaižot „Konsole“, ja iespējams, izveidot jaunu cilni, nevis jaunu logu"
 
 #. i18n: ectx: label, entry (ShowProgressInTaskBar), group (KonsoleWindow)
 #: settings/konsole.kcfg:42
 #, kde-format
 msgid "Show progress in task bar"
-msgstr ""
+msgstr "Rādīt progresu uzdevumu joslā"
 
 #. i18n: ectx: tooltip, entry (ShowProgressInTaskBar), group (KonsoleWindow)
 #: settings/konsole.kcfg:43
 #, kde-format
 msgid "When a script reports its progress, it will be shown in the task bar"
-msgstr ""
+msgstr "Kad skripts ziņo par savu progresu, tas tiks rādīts uzdevumu joslā"
 
 #. i18n: ectx: tooltip, entry (EnableSecuritySensitiveDBusAPI), group (KonsoleWindow)
 #: settings/konsole.kcfg:48
 #, kde-format
 msgid "DBus API like runCommand will be enabled"
-msgstr ""
+msgstr "Tiks ieslēgta D-Bus API, piemēram, „runCommand“"
 
 #. i18n: ectx: label, entry (ListenForZModemTerminalCodes), group (KonsoleWindow)
 #: settings/konsole.kcfg:52
 #, kde-format
 msgid "Listen for ZModem Terminal codes"
-msgstr ""
+msgstr "Klausīties „ZModem“ termināļa kodus"
 
 #. i18n: ectx: tooltip, entry (ListenForZModemTerminalCodes), group (KonsoleWindow)
 #: settings/konsole.kcfg:53
 #, kde-format
 msgid "Automatic send/receive files over serial connections"
-msgstr ""
+msgstr "Automātiski sūtīt/saņemt datnes pa seriālajiem savienojumiem"
 
 #. i18n: ectx: label, entry (ThumbnailSize), group (ThumbnailsSettings)
 #: settings/konsole.kcfg:62
@@ -2948,14 +2932,14 @@ msgstr "Kontrolē, vai „Konsole“ atsevišķām cilnēm izveido savas „cgro
 #, kde-format
 msgid ""
 "Determines the memory consumption level above which throttling will start"
-msgstr "Nosaka atmiņas izmantojuma līmeni, virs kuras tiek bremzēta darbība"
+msgstr "Nosaka atmiņas izmantojuma līmeni, virs kura tiek bremzēta darbība"
 
 #. i18n: ectx: label, entry (SplitViewVisibility), group (SplitView)
 #. i18n: ectx: label, entry (TabBarVisibility), group (TabBar)
 #: settings/konsole.kcfg:120 settings/konsole.kcfg:140
 #, kde-format
 msgid "Control the visibility of the whole tab bar"
-msgstr "Kontrolēt pilnas ciļņu joslas redzamību"
+msgstr "Kontrolē visas ciļņu joslas redzamību"
 
 #. i18n: ectx: label, entry (SplitDragHandleSize), group (SplitView)
 #: settings/konsole.kcfg:129
@@ -3009,7 +2993,7 @@ msgstr "Pārvaldīt „Ciļņu meklēšanas“ pogas redzamību ciļņu joslā"
 #: settings/konsole.kcfg:187
 #, kde-format
 msgid "Control where the \"Close tab\" button will be displayed"
-msgstr "Kontrolē to, vai būs redzama „Aizvērt cilni“ poga"
+msgstr "Kontrolē, kur tiks rādīta poga „Aizvērt cilni“"
 
 #. i18n: ectx: label, entry (NewTabBehavior), group (TabBar)
 #: settings/konsole.kcfg:196
@@ -3027,7 +3011,7 @@ msgstr "Palielināt ciļņu platumu"
 #: settings/konsole.kcfg:208
 #, kde-format
 msgid "Color-code tab when running inside a container"
-msgstr ""
+msgstr "Iekrāsot cilni, ja darbojas konteinerā"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowContainerTabColor)
 #. i18n: ectx: tooltip, entry (ShowContainerTabColor), group (TabBar)
@@ -3037,13 +3021,15 @@ msgid ""
 "When running inside a container (e.g. Distrobox or Toolbox), color-code the "
 "tab with a container-specific color"
 msgstr ""
+"Ja darbojas konteinerā (piem., „Distrobox“ vai „Toolbox“), iekrāsot cilni "
+"konteinera krāsā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowContainerStatusBar)
 #. i18n: ectx: label, entry (ShowContainerStatusBar), group (TabBar)
 #: settings/konsole.kcfg:213 settings/TabBarSettings.ui:335
 #, kde-format
 msgid "Show container label in terminal footer"
-msgstr ""
+msgstr "Rādīt konteinera etiķeti termināļa kājenē"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowContainerStatusBar)
 #. i18n: ectx: tooltip, entry (ShowContainerStatusBar), group (TabBar)
@@ -3053,6 +3039,8 @@ msgid ""
 "When running inside a container (e.g. Distrobox or Toolbox), show a label "
 "with the container name at the bottom of the terminal"
 msgstr ""
+"Ja darbojas konteinerā (piem., „Distrobox“ vai „Toolbox“), termināļa apakšā "
+"rādīt etiķeti ar konteinera nosaukumu"
 
 #. i18n: ectx: label, entry (scrollbackUseSystemLocation), group (FileLocation)
 #: settings/konsole.kcfg:230
@@ -3082,19 +3070,19 @@ msgstr "Ritināšanas atmiņas datnēm izmantot šo mapi"
 #: settings/konsole.kcfg:248
 #, kde-format
 msgid "Sync profile with system theme"
-msgstr ""
+msgstr "Sinhronizēt profilu ar sistēmas motīvu"
 
 #. i18n: ectx: label, entry (LightThemeProfile), group (LightDarkTheme)
 #: settings/konsole.kcfg:252
 #, kde-format
 msgid "Profile to use for light system theme"
-msgstr ""
+msgstr "Gaišam sistēmas motīvam izmantojamais profils"
 
 #. i18n: ectx: label, entry (DarkThemeProfile), group (LightDarkTheme)
 #: settings/konsole.kcfg:256
 #, kde-format
 msgid "Profile to use for dark system theme"
-msgstr ""
+msgstr "Tumšam sistēmas motīvam izmantojamais profils"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableMemoryMonitoring)
 #: settings/MemorySettings.ui:17
@@ -3104,16 +3092,7 @@ msgstr "Ieslēgt atmiņas pārraudzību:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: settings/MemorySettings.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "Changes will take effect upon restart. If enabled, sustained memory "
-#| "consumption by Konsole\n"
-#| "exceeding the specified value will cause systemd-oomd to eliminate the "
-#| "tab(s)\n"
-#| "containing the memory-intensive process(es). Note: enabling\n"
-#| "might cause greater slowdowns during high memory consumption and "
-#| "specifying\n"
-#| "excessively low values might still cause Konsole to be killed."
+#, kde-format
 msgid ""
 "Changes will take effect upon restart. If enabled, sustained memory "
 "consumption by Konsole exceeding the specified value will cause systemd-oomd "
@@ -3121,15 +3100,12 @@ msgid ""
 "enabling might cause greater slowdowns during high memory consumption and "
 "specifying excessively low values might still cause Konsole to be killed."
 msgstr ""
-"Izmaiņas stāsies spēkā pēc pārstartēšanas. Ja ieslēgts, tad „Konsole“ "
-"programmai,\n"
-"ilgstoši pārsniedzot noteiktu atmiņas lietojuma vērtību, „systemd-oomd“ "
-"serviss\n"
-"aizvērs cilni(-es), kas satur atmiņu intensīvu(-us) procesu(-us). Piezīme: "
-"ieslēgšana\n"
-"var izraisīt jūtamākus palēninājumus augstas atmiņas patērēšanas brīžos, "
-"savukārt\n"
-"ārkārtīgi zemu vērtību norādīšana var novest pie „Konsole“ nobeigšanas."
+"Izmaiņas stāsies spēkā pēc pārstartēšanas. Ja ieslēgts un „Konsole“ ilgstošs "
+"atmiņas patēriņš pārsniedz norādīto vērtību, „systemd-oomd“ likvidēs cilni(-"
+"es), kurā(-s) ir daudz atmiņas patērējošais(-ie) process(-i). Piezīme: "
+"ieslēgšana var izraisīt lielākus palēninājumus augsta atmiņas patēriņa "
+"laikā, un pārmērīgi zemu vērtību norādīšana joprojām var izraisīt „Konsole“ "
+"nobeigšanu."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: settings/MemorySettings.ui:59
@@ -3154,12 +3130,12 @@ msgid ""
 "format=guided&product=konsole&component=kpart\">bug report</a> if you desire "
 "a change to how these are handled.</body></html>"
 msgstr ""
-"<html><head/><body><p>Programmas, kas izmanto „KonsolePart“ dalās ar "
-"profiliem.</p><p>Tās nedalās ar „Konsole“ vai citu programmu ar:"
-"<ul><li>noklusējuma profilu</li><li>izvēlnē redzamo</li><li>saīsnēm</li></"
-"ul></p><p>Droši izveidojiet „Konsole“ <a href=\"https://bugs.kde.org/"
+"<html><head/><body><p>Programmas, kas izmanto „KonsolePart“, koplieto "
+"profilus.</p><p>Ar „Konsole“ vai citām programmām tās nekoplieto:"
+"<ul><li>noklusējuma profilu</li><li>rādīšanu izvēlnē</li><li>saīsnes</li></"
+"ul></p><p>Droši aizpildiet „Konsole“ <a href=\"https://bugs.kde.org/"
 "enter_bug.cgi?format=guided&product=konsole&component=kpart\">kļūdas "
-"ziņojumu</a>, ja vēlaties mainīt šo darbību.</body></html>"
+"ziņojumu</a>, ja vēlaties mainīt to apstrādi.</body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, newProfileButton)
 #: settings/ProfileSettings.ui:51
@@ -3191,7 +3167,7 @@ msgstr "&Rediģēt..."
 #: settings/ProfileSettings.ui:77
 #, kde-format
 msgid "Delete the selected profile"
-msgstr "Dzēst izvēlētos profilu"
+msgstr "Dzēst atlasīto profilu"
 
 #. i18n: ectx: property (text), widget (QPushButton, deleteProfileButton)
 #: settings/ProfileSettings.ui:80
@@ -3203,41 +3179,38 @@ msgstr "&Noņemt"
 #: settings/ProfileSettings.ui:90
 #, kde-format
 msgid "Set the selected profile as the default for new terminal sessions"
-msgstr "Iestatīt atlasīto profilu kā noklusēto jaunām termināļa sesijām"
+msgstr ""
+"Iestatīt atlasīto profilu kā noklusējuma profilu jaunām termināļa sesijām"
 
 #. i18n: ectx: property (text), widget (QPushButton, setAsDefaultButton)
 #: settings/ProfileSettings.ui:93
 #, kde-format
 msgid "&Set as Default"
-msgstr "&Iestatīt kā noklusēto"
+msgstr "&Iestatīt kā noklusējumu"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, setLightProfileButton)
 #: settings/ProfileSettings.ui:103
-#, fuzzy, kde-format
-#| msgid "Set the selected profile as the default for new terminal sessions"
+#, kde-format
 msgid "Set the selected profile as the light theme profile"
-msgstr "Iestatīt atlasīto profilu kā noklusēto jaunām termināļa sesijām"
+msgstr "Iestatīt atlasīto profilu kā gaišā motīva profilu"
 
 #. i18n: ectx: property (text), widget (QPushButton, setLightProfileButton)
 #: settings/ProfileSettings.ui:106
-#, fuzzy, kde-format
-#| msgid "&Set as Default"
+#, kde-format
 msgid "&Set as Light"
-msgstr "&Iestatīt kā noklusēto"
+msgstr "&Iestatīt kā gaišo"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, setDarkProfileButton)
 #: settings/ProfileSettings.ui:116
-#, fuzzy, kde-format
-#| msgid "Set the selected profile as the default for new terminal sessions"
+#, kde-format
 msgid "Set the selected profile as the dark theme profile"
-msgstr "Iestatīt atlasīto profilu kā noklusēto jaunām termināļa sesijām"
+msgstr "Iestatīt atlasīto profilu kā tumšā motīva profilu"
 
 #. i18n: ectx: property (text), widget (QPushButton, setDarkProfileButton)
 #: settings/ProfileSettings.ui:119
-#, fuzzy, kde-format
-#| msgid "&Set as Default"
+#, kde-format
 msgid "&Set as Dark"
-msgstr "&Iestatīt kā noklusēto"
+msgstr "&Iestatīt kā tumšo"
 
 #. i18n: ectx: attribute (title), widget (QWidget, appearanceTab)
 #: settings/TabBarSettings.ui:39
@@ -3250,7 +3223,7 @@ msgstr "Izskats"
 #: settings/TabBarSettings.ui:56
 #, kde-format
 msgid "Show:"
-msgstr "Parādīt:"
+msgstr "Rādīt:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, ShowTabBarWhenNeeded)
 #: settings/TabBarSettings.ui:68
@@ -3367,7 +3340,7 @@ msgstr "Atsevišķu ciļņu platumu izplest līdz visam logam"
 #: settings/TabBarSettings.ui:325
 #, kde-format
 msgid "Color-code tab when inside a container"
-msgstr ""
+msgstr "Iekrāsot cilni, ja atrodas konteinerā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarUseUserStyleSheet)
 #: settings/TabBarSettings.ui:342
@@ -3583,12 +3556,12 @@ msgstr "Apstiprināt ielīmēšanu"
 #: terminalDisplay/TerminalDisplay.cpp:2481
 #, kde-format
 msgid "End Of Text/Interrupt: may exit the current process"
-msgstr "Teksta beigas/pārtraukums: varat iziet no aktīvā procesa"
+msgstr "Teksta beigas/pārtraukums: var likt pašreizējam procesam iziet"
 
 #: terminalDisplay/TerminalDisplay.cpp:2482
 #, kde-format
 msgid "End Of Transmission: may exit the current process"
-msgstr "Nosūtīšanas beigas: varat iziet no aktīvā procesa"
+msgstr "Pārraides beigas: var likt pašreizējam procesam iziet"
 
 #: terminalDisplay/TerminalDisplay.cpp:2483
 #, kde-format
@@ -3603,12 +3576,12 @@ msgstr "Backspace"
 #: terminalDisplay/TerminalDisplay.cpp:2485
 #, kde-format
 msgid "Device Control Three/XOFF: suspends output"
-msgstr "Ierīces kontrole 3/XOFF: aiztur izvadi"
+msgstr "Ierīces vadība 3/XOFF: aiztur izvadi"
 
 #: terminalDisplay/TerminalDisplay.cpp:2486
 #, kde-format
 msgid "Substitute/Suspend: may suspend current process"
-msgstr "Aizvietošana/aizturēšana: varat aizturēt aktīvo procesu"
+msgstr "Aizvietošana/aizturēšana: var aizturēt pašreizējo procesu"
 
 #: terminalDisplay/TerminalDisplay.cpp:2487
 #, kde-format
@@ -3618,7 +3591,7 @@ msgstr "„Escape“: lietots termināļa stāvokļa manipulēšanai"
 #: terminalDisplay/TerminalDisplay.cpp:2488
 #, kde-format
 msgid "File Separator/Quit: may abort the current process"
-msgstr "Datnes atdalītājs/iziešana: varat izslēgt pašreizējo procesu"
+msgstr "Datņu atdalītājs/iziešana: var pārtraukt pašreizējo procesu"
 
 #: terminalDisplay/TerminalDisplay.cpp:2511
 #, kde-format
@@ -3626,8 +3599,8 @@ msgid ""
 "The text you're trying to paste contains hidden control characters, do you "
 "want to filter them out?"
 msgstr ""
-"Teksts, kuru grasāties ielīmēt, satur neredzamas kontroles rakstzīmes. Vai "
-"vēlaties tā izfiltrēt laukā?"
+"Teksts, kuru grasāties ielīmēt, satur slēptas vadības rakstzīmes. Vai "
+"vēlaties tās izfiltrēt?"
 
 #: terminalDisplay/TerminalDisplay.cpp:2514
 #, kde-format
@@ -3639,7 +3612,7 @@ msgstr "Apstiprināt ielīmēšanu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste &without control characters"
-msgstr "Ielīmēt &bez kontroles rakstzīmēm"
+msgstr "Ielīmēt &bez vadības rakstzīmēm"
 
 #: terminalDisplay/TerminalDisplay.cpp:2516
 #, kde-format
@@ -3667,7 +3640,7 @@ msgstr ""
 #: terminalDisplay/TerminalDisplay.cpp:2806
 #, kde-format
 msgid "This terminal is read-only."
-msgstr "Šis terminālis ir tikai lasāmā režīmā"
+msgstr "Šis terminālis ir tikai lasāms."
 
 #: terminalDisplay/TerminalDisplay.cpp:3212
 #, kde-format
@@ -3725,19 +3698,19 @@ msgstr "Sadalīt skatu automātiski no nākamās cilnes"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Load a new tab with layout 2x2 terminals"
-msgstr "Ielādēt jaunu cilni ar izkārtojumu 2×2 termināļi"
+msgstr "Ielādēt jaunu cilni ar 2×2 termināļu izkārtojumu"
 
 #: ViewManager.cpp:193
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Load a new tab with layout 2x1 terminals"
-msgstr "Ielādēt jaunu cilni ar izkārtojumu 2×1 terminālis"
+msgstr "Ielādēt jaunu cilni ar 2×1 termināļu izkārtojumu"
 
 #: ViewManager.cpp:202
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Load a new tab with layout 1x2 terminals"
-msgstr "Ielādēt jaunu cilni ar izkārtojumu 1×2 termināļi"
+msgstr "Ielādēt jaunu cilni ar 1×2 termināļu izkārtojumu"
 
 #: ViewManager.cpp:210
 #, kde-format
@@ -3800,20 +3773,16 @@ msgid "Focus Right Terminal"
 msgstr "Fokuss uz labo termināli"
 
 #: ViewManager.cpp:287
-#, fuzzy, kde-format
-#| msgctxt "@action Shortcut entry"
-#| msgid "Focus Left Terminal"
+#, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Focus Next Terminal"
-msgstr "Fokuss uz kreiso termināli"
+msgstr "Fokuss uz nākamo termināli"
 
 #: ViewManager.cpp:293
-#, fuzzy, kde-format
-#| msgctxt "@action Shortcut entry"
-#| msgid "Focus Below Terminal"
+#, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Focus Previous Terminal"
-msgstr "Fokuss uz apakšējo termināli"
+msgstr "Fokuss uz iepriekšējo termināli"
 
 #: ViewManager.cpp:299
 #, kde-format
@@ -4046,12 +4015,14 @@ msgid ""
 "Allow terminal programs to use the Kitty keyboard protocol for enhanced "
 "keyboard input"
 msgstr ""
+"Ļaut termināļa programmām izmantot „Kitty“ tastatūras protokolu uzlabotai "
+"tastatūras ievadei"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableKittyKeyboardButton)
 #: widgets/EditProfileAdvancedPage.ui:217
 #, kde-format
 msgid "Kitty keyboard protocol"
-msgstr ""
+msgstr "„Kitty“ tastatūras protokols"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: widgets/EditProfileAdvancedPage.ui:242
@@ -4196,16 +4167,12 @@ msgstr "Atlasīto fontu izmantot līniju rakstzīmēm iebūvētā koda vietā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useFontLineCharactersButton)
 #: widgets/EditProfileAppearancePage.ui:191
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Characters for drawing lines for a frame or box in TUI programs. Not a "
-#| "row of characters."
-#| msgid ">Use line characters contained in font"
+#, kde-format
 msgctxt ""
 "Characters for drawing lines for a frame or box in TUI programs. Not a row "
 "of characters."
 msgid "Use line characters contained in font"
-msgstr ">Izmantot fontā ietvertās līniju rakstzīmes"
+msgstr "Izmantot fontā ietvertās līniju rakstzīmes"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, useFontBrailleCharactersButton)
 #: widgets/EditProfileAppearancePage.ui:198
@@ -4265,7 +4232,7 @@ msgstr "Krāsa:"
 #: widgets/EditProfileAppearancePage.ui:313
 #, kde-format
 msgid "Set the cursor to match the color of the character underneath it."
-msgstr "Atlasiet, lai kursora krāsa sakristu ar apakšā esošā simbola krāsu."
+msgstr "Iestatīt kursora krāsu atbilstoši zem tā esošās rakstzīmes krāsai."
 
 #. i18n: ectx: property (text), widget (QRadioButton, autoCursorColorButton)
 #: widgets/EditProfileAppearancePage.ui:316
@@ -4333,17 +4300,15 @@ msgstr "Ieslēgts"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: widgets/EditProfileAppearancePage.ui:449
-#, fuzzy, kde-format
-#| msgid "Activation:"
+#, kde-format
 msgid "Animation:"
-msgstr "Aktivizēšana:"
+msgstr "Animācija:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableAnimatingCursorButton)
 #: widgets/EditProfileAppearancePage.ui:465
-#, fuzzy, kde-format
-#| msgid "Make the cursor blink regularly"
+#, kde-format
 msgid "Make the cursor animate smoothly"
-msgstr "Likt kursoram regulāri mirgot"
+msgstr "Likt kursoram plūdeni animēties"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #. i18n: ectx: attribute (title), widget (QWidget, miscTab)
@@ -4420,7 +4385,7 @@ msgstr "Rādīt informāciju par termināļa izmēru pēc izmēra maiņas"
 #: widgets/EditProfileAppearancePage.ui:702
 #, kde-format
 msgid "Display Vertical line at column:"
-msgstr "Kolonnā parādīt vertikālu līniju"
+msgstr "Parādīt vertikālu līniju kolonnā:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: widgets/EditProfileAppearancePage.ui:733
@@ -4497,10 +4462,9 @@ msgstr "Kompleksais teksta izkārtojums"
 
 #. i18n: ectx: property (text), widget (QLabel, charactersLabel)
 #: widgets/EditProfileAppearancePage.ui:909
-#, fuzzy, kde-format
-#| msgid "Word characters:"
+#, kde-format
 msgid "Characters:"
-msgstr "Vārda rakstzīmes:"
+msgstr "Rakstzīmes:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordMode)
 #: widgets/EditProfileAppearancePage.ui:924
@@ -4540,7 +4504,7 @@ msgstr "ASCII rakstzīmju vārdus renderēt kopā"
 #: widgets/EditProfileAppearancePage.ui:959
 #, kde-format
 msgid "ASCII characters "
-msgstr "ACII rakstzīmes"
+msgstr "ASCII rakstzīmes "
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeCoding)
 #: widgets/EditProfileAppearancePage.ui:972
@@ -4549,13 +4513,14 @@ msgid ""
 "Render words made of characters that usually appear in coding ligatures "
 "together."
 msgstr ""
+"Kopā atveidot vārdus, kas veidoti no rakstzīmēm, kuras parasti sastopamas "
+"programmēšanas ligatūrās."
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeCoding)
 #: widgets/EditProfileAppearancePage.ui:975
-#, fuzzy, kde-format
-#| msgid "Word characters:"
+#, kde-format
 msgid "Coding ligatures characters"
-msgstr "Vārda rakstzīmes:"
+msgstr "Programmēšanas ligatūru rakstzīmes"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeBrahmic)
 #: widgets/EditProfileAppearancePage.ui:988
@@ -4576,12 +4541,14 @@ msgid ""
 "Apply hinting to glyphs when rendering, which may improve the legibility of "
 "certain fonts with some displays"
 msgstr ""
+"Atveidošanā lietot glifu norādīšanu (hinting), kas dažos displejos var "
+"uzlabot noteiktu fontu salasāmību"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fontHinting)
 #: widgets/EditProfileAppearancePage.ui:1007
 #, kde-format
 msgid "Font hinting"
-msgstr ""
+msgstr "Fontu norādīšana"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: widgets/EditProfileAppearancePage.ui:1022
@@ -4591,11 +4558,9 @@ msgstr "Emodži fonts:"
 
 #. i18n: ectx: property (text), widget (QLabel, renderingLabel)
 #: widgets/EditProfileAppearancePage.ui:1048
-#, fuzzy, kde-format
-#| msgctxt "A hortizonal line on the bottom edge"
-#| msgid "Underline"
+#, kde-format
 msgid "Rendering:"
-msgstr "Pasvītrojums"
+msgstr "Atveidošana:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBidiRenderingButton)
 #: widgets/EditProfileAppearancePage.ui:1063
@@ -4604,14 +4569,14 @@ msgid ""
 "Enable Bi-Directional display on terminals (valid for Arabic, Farsi or "
 "Hebrew only)"
 msgstr ""
-"Aktivēt termināļos divvirzienu attēlošanu (ietekmē tikai Arābu, Farsi un "
-"Ebreju lokāles)"
+"Ieslēgt divvirzienu attēlošanu termināļos (attiecas tikai uz arābu, farsi un "
+"ebreju valodu)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableBidiRenderingButton)
 #: widgets/EditProfileAppearancePage.ui:1066
 #, kde-format
 msgid "Bi-Directional text rendering"
-msgstr "Ieslēgt divvirzienu teksta attēlošanu"
+msgstr "Divvirzienu teksta attēlošana"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, bidiLineLTR)
 #: widgets/EditProfileAppearancePage.ui:1079
@@ -4632,14 +4597,14 @@ msgstr "rindas vienmēr no kreisās uz labo"
 #, kde-format
 msgid "Treat table drawing characters as strong LTR."
 msgstr ""
-"Tabulu zīmēšanas rakstzīmes uzskatīt kā nozīmīgas no kreisās uz labo "
-"rakstzīmes."
+"Tabulu zīmēšanas rakstzīmes uzskatīt par nozīmīgām no kreisās uz labo "
+"rakstzīmēm."
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableBidiTableDirOverrideButton)
 #: widgets/EditProfileAppearancePage.ui:1098
 #, kde-format
 msgid "Table characters BiDi mode override"
-msgstr "Tabulas rakstzīmes pārraksta divvirzienu režīmu"
+msgstr "Tabulas rakstzīmju divvirzienu režīma pārdefinēšana"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ignoreWcWidth)
 #: widgets/EditProfileAppearancePage.ui:1111
@@ -4651,14 +4616,13 @@ msgstr "Ignorēt problemātisko rakstzīmju „wcwidth“"
 #: widgets/EditProfileAppearancePage.ui:1114
 #, kde-format
 msgid "Override wcwidth"
-msgstr "Pārrakstīt „wcwidth“"
+msgstr "Pārdefinēt „wcwidth“"
 
 #. i18n: ectx: property (toolTip), widget (QWidget, badgeTab)
 #: widgets/EditProfileAppearancePage.ui:1158
-#, fuzzy, kde-format
-#| msgid "<html><head/><body><p>Complex Text Layout</p></body></html>"
+#, kde-format
 msgid "<html><head/><body><p>Badge overlay options</p></body></html>"
-msgstr "<html><head/><body><p>Kompleksais teksta izkārtojums</p></body></html>"
+msgstr "<html><head/><body><p>Emblēmas pārklājuma opcijas</p></body></html>"
 
 #. i18n: ectx: attribute (title), widget (QWidget, badgeTab)
 #. i18n: ectx: property (text), widget (QCheckBox, badgeEnabled)
@@ -4666,7 +4630,7 @@ msgstr "<html><head/><body><p>Kompleksais teksta izkārtojums</p></body></html>"
 #: widgets/EditProfileAppearancePage.ui:1425
 #, kde-format
 msgid "Badge Overlay"
-msgstr ""
+msgstr "Emblēmas pārklājums"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, badge_label_1)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, badgeTextEdit)
@@ -4675,13 +4639,13 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Default text of badge."
-msgstr ""
+msgstr "Emblēmas noklusējuma teksts."
 
 #. i18n: ectx: property (text), widget (QLabel, badge_label_1)
 #: widgets/EditProfileAppearancePage.ui:1188
 #, kde-format
 msgid "Badge text:"
-msgstr ""
+msgstr "Emblēmas teksts:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeVariablesHelpLabel)
 #: widgets/EditProfileAppearancePage.ui:1215
@@ -4692,6 +4656,10 @@ msgid ""
 "hostname), \\(session.process), \\(env.VARIABLE_NAME)</small></p></body></"
 "html>"
 msgstr ""
+"<html><head/><body><p><small><b>Pieejamie mainīgie:</b> \\(session.title), "
+"\\(session.name), \\(session.id), \\(session.directory), \\(session."
+"hostname), \\(session.process), \\(env.VARIABLE_NAME)</small></p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeEscapeSequenceHelpLabel)
 #: widgets/EditProfileAppearancePage.ui:1234
@@ -4701,6 +4669,9 @@ msgid ""
 "settings on this page to configure badge text, color, font, text-only mode "
 "and transparency.</small></p></body></html>"
 msgstr ""
+"<html><head/><body><p><small><b>Emblēmas konfigurācija:</b><br/>Emblēmas "
+"tekstu, krāsu, fontu, tikai teksta režīmu un caurspīdīgumu konfigurējiet ar "
+"profila iestatījumiem šajā lapā.</small></p></body></html>"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, badge_label_2)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, badgeFontEdit)
@@ -4709,72 +4680,69 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Badge font family."
-msgstr ""
+msgstr "Emblēmas fontu saime."
 
 #. i18n: ectx: property (text), widget (QLabel, badge_label_2)
 #: widgets/EditProfileAppearancePage.ui:1258
 #, kde-format
 msgid "Badge font family:"
-msgstr ""
+msgstr "Emblēmas fontu saime:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeFontSizeLabel)
 #: widgets/EditProfileAppearancePage.ui:1289
 #, kde-format
 msgid "Badge font size:"
-msgstr ""
+msgstr "Emblēmas fonta izmērs:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeColorLabel)
 #: widgets/EditProfileAppearancePage.ui:1318
-#, fuzzy, kde-format
-#| msgid "Tab Co&lor:"
+#, kde-format
 msgid "Badge color:"
-msgstr "&Ciļņu krāsa:"
+msgstr "Emblēmas krāsa:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, badgeColorSelectButton)
 #: widgets/EditProfileAppearancePage.ui:1333
-#, fuzzy, kde-format
-#| msgid "Select the color used to draw the border"
+#, kde-format
 msgid "Select the color used to draw the badge"
-msgstr "Atlasiet krāsu, kas ir izmantojama apmales zīmēšanai"
+msgstr "Atlasiet krāsu, kas ir izmantojama emblēmas zīmēšanai"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, badgeTextOnlyCheckBox)
 #: widgets/EditProfileAppearancePage.ui:1346
 #, kde-format
 msgid "Display badge as text only without background rectangle"
-msgstr ""
+msgstr "Rādīt emblēmu tikai kā tekstu bez fona taisnstūra"
 
 #. i18n: ectx: property (text), widget (QCheckBox, badgeTextOnlyCheckBox)
 #: widgets/EditProfileAppearancePage.ui:1349
-#, fuzzy, kde-format
-#| msgid "Red error background:"
+#, kde-format
 msgid "Text only (no background)"
-msgstr "Sarkans kļūdu fons:"
+msgstr "Tikai teksts (bez fona)"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeTransparencyLabel)
 #: widgets/EditProfileAppearancePage.ui:1364
-#, fuzzy, kde-format
-#| msgid "Wallpaper transparency:"
+#, kde-format
 msgid "Transparency:"
-msgstr "Tapetes caurspīdīgums:"
+msgstr "Caurspīdīgums:"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, badgeTransparencySlider)
 #: widgets/EditProfileAppearancePage.ui:1379
 #, kde-format
 msgid "Set badge transparency (0 = fully transparent, 255 = opaque)"
 msgstr ""
+"Iestatīt emblēmas caurspīdīgumu (0 = pilnīgi caurspīdīga, 255 = "
+"necaurspīdīga)"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeTransparencyValueLabel)
 #: widgets/EditProfileAppearancePage.ui:1404
 #, kde-format
 msgid "180"
-msgstr ""
+msgstr "180"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, badgeEnabled)
 #: widgets/EditProfileAppearancePage.ui:1422
-#, fuzzy, kde-format
-#| msgid "Enable word mode text rendering"
+#, kde-format
 msgid "Enable badge overlay rendering"
-msgstr "Ieslēgt teksta attēlošanu vārdu režīmā"
+msgstr "Ieslēgt emblēmas pārklājuma atveidošanu"
 
 #: widgets/EditProfileDialog.cpp:73
 #, kde-format
@@ -4785,7 +4753,7 @@ msgstr "Rediģēt profilu"
 #, kde-format
 msgctxt "@title:tab Generic, common options"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: widgets/EditProfileDialog.cpp:113
 #, kde-format
@@ -4810,7 +4778,7 @@ msgstr "Tastatūra"
 #: widgets/EditProfileDialog.cpp:160
 #, kde-format
 msgid "Key bindings"
-msgstr "Taustiņu saīsnes"
+msgstr "Taustiņu piesaistes"
 
 #: widgets/EditProfileDialog.cpp:171
 #, kde-format
@@ -4821,7 +4789,7 @@ msgstr "Pele"
 #, kde-format
 msgctxt "@title:tab Complex options"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: widgets/EditProfileDialog.cpp:297
 #, kde-kuit-format
@@ -4851,7 +4819,7 @@ msgstr "Profils ar nosaukumu „%1“ jau eksistē."
 #, kde-format
 msgctxt "@info"
 msgid "Profile name exceeded maximum allowed length (%1)."
-msgstr "Profila nosaukums ir sasniedzis maksimālo atļauto garumu (%1)."
+msgstr "Profila nosaukums pārsniedza maksimālo atļauto garumu (%1)."
 
 #: widgets/EditProfileDialog.cpp:390
 #, kde-format
@@ -4878,39 +4846,27 @@ msgid "Edit Profile \"%1\""
 msgstr "Rediģēt profilu „%1“"
 
 #: widgets/EditProfileDialog.cpp:535
-#, fuzzy, kde-format
-#| msgctxt "Do not show a close button"
-#| msgid "None"
+#, kde-format
 msgid "None"
-msgstr "Nerādīt"
+msgstr "Nav"
 
 #: widgets/EditProfileDialog.cpp:554
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Suffix of the number of columns (N columns). The leading space is needed "
-#| "to separate it from the number value."
-#| msgid " column"
-#| msgid_plural " columns"
+#, kde-format
 msgctxt "@item number of columns"
 msgid "%v column"
 msgid_plural "%v columns"
-msgstr[0] " kolonna"
-msgstr[1] " kolonnas"
-msgstr[2] " kolonnu"
+msgstr[0] "%v kolonna"
+msgstr[1] "%v kolonnas"
+msgstr[2] "%v kolonnu"
 
 #: widgets/EditProfileDialog.cpp:555
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Suffix of the number of rows (N rows). The leading space is needed to "
-#| "separate it from the number value."
-#| msgid " row"
-#| msgid_plural " rows"
+#, kde-format
 msgctxt "@item number of rows"
 msgid "%v row"
 msgid_plural "%v rows"
-msgstr[0] " rinda"
-msgstr[1] " rindas"
-msgstr[2] " rindu"
+msgstr[0] "%v rinda"
+msgstr[1] "%v rindas"
+msgstr[2] "%v rindu"
 
 #: widgets/EditProfileDialog.cpp:567
 #, kde-format
@@ -4948,16 +4904,13 @@ msgid "One environment variable per line"
 msgstr "Viens vides mainīgais katrā rindā"
 
 #: widgets/EditProfileDialog.cpp:717
-#, fuzzy, kde-format
-#| msgctxt "Unit of time"
-#| msgid " second"
-#| msgid_plural " seconds"
+#, kde-format
 msgctxt "@item number of seconds"
 msgid "%v second"
 msgid_plural "%v seconds"
-msgstr[0] " sekunde"
-msgstr[1] " sekundes"
-msgstr[2] " sekunžu"
+msgstr[0] "%v sekunde"
+msgstr[1] "%v sekundes"
+msgstr[2] "%v sekunžu"
 
 #: widgets/EditProfileDialog.cpp:847
 #, kde-format
@@ -4970,11 +4923,10 @@ msgid "Get New..."
 msgstr "Iegūt jaunus..."
 
 #: widgets/EditProfileDialog.cpp:1422
-#, fuzzy, kde-format
-#| msgid "System Bell"
+#, kde-format
 msgctxt "Default emoji font placeholder"
 msgid "System Default"
-msgstr "Sistēmas zvans"
+msgstr "Sistēmas noklusējums"
 
 #: widgets/EditProfileDialog.cpp:1455
 #, kde-kuit-format
@@ -5041,7 +4993,7 @@ msgstr "Pielāgota teksta redaktora komanda"
 #: widgets/EditProfileGeneralPage.ui:42
 #, kde-format
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: widgets/EditProfileGeneralPage.ui:85
@@ -5104,26 +5056,27 @@ msgid ""
 "When opening a new tab or split, automatically enter the same container "
 "(Toolbox, Distrobox) as the current session"
 msgstr ""
+"Atverot jaunu cilni vai sadalītu skatu, automātiski ieiet tajā pašā "
+"konteinerā („Toolbox“, „Distrobox“), kurā ir pašreizējā sesija"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inheritContainerButton)
 #: widgets/EditProfileGeneralPage.ui:169
-#, fuzzy, kde-format
-#| msgid "Start in same directory as current session"
+#, kde-format
 msgid "Enter same container as current session"
-msgstr "Sākt tajā pašā mapē, kurā ir aktīvā sesija"
+msgstr "Ieiet tajā pašā konteinerā, kurā ir pašreizējā sesija"
 
 #. i18n: ectx: property (text), widget (QLabel, containerLabel)
 #: widgets/EditProfileGeneralPage.ui:184
 #, kde-format
 msgid "Always start in container:"
-msgstr ""
+msgstr "Vienmēr sākt konteinerā:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, containerCombo)
 #: widgets/EditProfileGeneralPage.ui:197
 #, kde-format
 msgid ""
 "Always start new sessions using this profile inside the selected container"
-msgstr ""
+msgstr "Vienmēr sākt jaunas sesijas ar šo profilu atlasītajā konteinerā"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: widgets/EditProfileGeneralPage.ui:210
@@ -5153,7 +5106,7 @@ msgid ""
 "for these entries to work.</p></body></html>"
 msgstr ""
 "<html><head/><body><p><span style=\" font-style:italic;\">Iestatījumi → "
-"Konfigurēt „Konsole“ → Pamata → Atcerēties loga izmēru</span> jābūt "
+"Konfigurēt „Konsole“ → Vispārīgi → Atcerēties loga izmēru</span> jābūt "
 "izslēgtam, lai šīs opcijas darbotos.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, terminalBellLabel)
@@ -5185,7 +5138,7 @@ msgstr "Profila nosaukums"
 #: widgets/EditProfileGeneralPage.ui:417
 #, kde-format
 msgid "Default Profile"
-msgstr "Noklusētais profils"
+msgstr "Noklusējuma profils"
 
 #. i18n: ectx: attribute (title), widget (QWidget, semantic)
 #: widgets/EditProfileGeneralPage.ui:461
@@ -5197,7 +5150,7 @@ msgstr "Semantiskā integrācija"
 #: widgets/EditProfileGeneralPage.ui:491
 #, kde-format
 msgid "Up/Down Arrows emulation"
-msgstr "Pogu augšup/lejup emulācija"
+msgstr "Augšup/lejup bultiņu emulācija"
 
 #. i18n: ectx: property (text), widget (QCheckBox, semanticInputClick)
 #: widgets/EditProfileGeneralPage.ui:498
@@ -5209,7 +5162,7 @@ msgstr "Peles klikšķis ievades rindā pārvieto kursoru"
 #: widgets/EditProfileGeneralPage.ui:513
 #, kde-format
 msgid "Semantic hints:"
-msgstr "Semantiskie ieteikumi"
+msgstr "Semantiskie ieteikumi:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, semanticHintsNever)
 #. i18n: ectx: property (text), widget (QRadioButton, errorBarsNever)
@@ -5266,13 +5219,13 @@ msgstr "Sarkans kļūdu fons:"
 #: widgets/EditProfileGeneralPage.ui:663
 #, kde-format
 msgid "Alternating bars:"
-msgstr "Pārmaiņu joslas:"
+msgstr "Pārmaiņus joslas:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_50)
 #: widgets/EditProfileGeneralPage.ui:713
 #, kde-format
 msgid "Alternating background:"
-msgstr "Pārmaiņu fons:"
+msgstr "Pārmaiņus fons:"
 
 #. i18n: ectx: property (text), widget (QLabel, note)
 #: widgets/EditProfileKeyboardPage.ui:17
@@ -5284,16 +5237,18 @@ msgid ""
 "terminal program. For more information on how to customize the key bindings "
 "check the Konsole Handbook."
 msgstr ""
-"Taustiņu saīsnes kontrolē, kā termināļu logs taustiņu kombinācijas pārveido "
-"rakstzīmju secībā, kas tiek nosūtīta aktīvajai termināļa programmai. Lai "
-"iegūtu vairāk informācijas par taustiņu saīšņu pielāgošanu, skatiet "
-"„Konsole“ rokasgrāmatu."
+"Taustiņu piesaistes nosaka, kā taustiņu kombinācijas termināļa logā tiek "
+"pārveidotas rakstzīmju plūsmā, kas pēc tam tiek nosūtīta aktīvajai termināļa "
+"programmai. Plašāku informāciju par taustiņu piesaistu pielāgošanu skatiet "
+"„Konsole“ rokasgrāmatā."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, newKeyBindingsButton)
 #: widgets/EditProfileKeyboardPage.ui:60
 #, kde-format
 msgid "Create a new key bindings scheme based upon the selected bindings"
-msgstr "Izveidot jaunu taustiņu saīšņu shēmu, balstoties pašreizējās saīsnēs"
+msgstr ""
+"Izveidot jaunu taustiņu piesaistu shēmu, par pamatu ņemot atlasītās "
+"piesaistes"
 
 #. i18n: ectx: property (text), widget (QPushButton, newKeyBindingsButton)
 #: widgets/EditProfileKeyboardPage.ui:63
@@ -5306,19 +5261,20 @@ msgstr "Jauna..."
 #: widgets/EditProfileKeyboardPage.ui:70
 #, kde-format
 msgid "Edit the selected key bindings scheme"
-msgstr "Rediģēt atlasīto taustiņu saīšņu shēmu"
+msgstr "Rediģēt atlasīto taustiņu piesaistu shēmu"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, removeKeyBindingsButton)
 #: widgets/EditProfileKeyboardPage.ui:80
 #, kde-format
 msgid "Delete the selected key bindings scheme"
-msgstr "Dzēst atlasīto taustiņu saīšņu shēmu"
+msgstr "Dzēst atlasīto taustiņu piesaistu shēmu"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, resetKeyBindingsButton)
 #: widgets/EditProfileKeyboardPage.ui:90
 #, kde-format
 msgid "Reset the selected key bindings scheme to its default values"
-msgstr "Atiestatīt atlasīto taustiņu saīšņu shēmu uz tās noklusējuma vērtībām"
+msgstr ""
+"Atiestatīt atlasīto taustiņu piesaistu shēmu uz tās noklusējuma vērtībām"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: widgets/EditProfileMousePage.ui:36
@@ -5335,8 +5291,8 @@ msgid ""
 "Characters which are considered part of a word when double-clicking to "
 "select whole words in the terminal."
 msgstr ""
-"Rakstzīmes, kas ir uzskatāmas par vārda daļu, terminālī veicot dubultklikšķi "
-"uz vārda, lai to iezīmētu."
+"Rakstzīmes, kas tiek uzskatītas par vārda daļu, terminālī veicot "
+"dubultklikšķi uz vārda, lai to atlasītu."
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: widgets/EditProfileMousePage.ui:56
@@ -5384,20 +5340,20 @@ msgstr "No atlases"
 #: widgets/EditProfileMousePage.ui:197
 #, kde-format
 msgid "Right-click:"
-msgstr ""
+msgstr "Labais klikšķis:"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteDisabledButton)
 #: widgets/EditProfileMousePage.ui:209
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Right-click shows context menu"
-msgstr ""
+msgstr "Labais klikšķis parāda konteksta izvēlni"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteDisabledButton)
 #: widgets/EditProfileMousePage.ui:212
 #, kde-format
 msgid "Opens context menu"
-msgstr ""
+msgstr "Atver konteksta izvēlni"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteFromClipboardButton)
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteFromX11SelectionButton)
@@ -5405,21 +5361,19 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Control+right-click shows context menu"
-msgstr ""
+msgstr "„Ctrl“+labais klikšķis parāda konteksta izvēlni"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteFromClipboardButton)
 #: widgets/EditProfileMousePage.ui:225
-#, fuzzy, kde-format
-#| msgid "From clipboard"
+#, kde-format
 msgid "Pastes from clipboard"
-msgstr "No starpliktuves"
+msgstr "Ielīmē no starpliktuves"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteFromX11SelectionButton)
 #: widgets/EditProfileMousePage.ui:238
-#, fuzzy, kde-format
-#| msgid "Paste Selection"
+#, kde-format
 msgid "Pastes from selection"
-msgstr "Ielīmēt izvēlēto"
+msgstr "Ielīmē no atlases"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widgets/EditProfileMousePage.ui:266
@@ -5455,38 +5409,37 @@ msgstr "Kopēt tekstu kā HTML"
 #: widgets/EditProfileMousePage.ui:298
 #, kde-format
 msgid "Trim leading spaces in selected text, useful in some instances"
-msgstr "Dzēst tukšu rakstzīmi atlasīta teksta sākumā — reizēm noderīgi"
+msgstr "Noņemt sākuma atstarpes atlasītajā tekstā — dažreiz noderīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, trimLeadingSpacesButton)
 #: widgets/EditProfileMousePage.ui:301
 #, kde-format
 msgid "Trim leading spaces"
-msgstr "Dzēst atstarpi sākumā"
+msgstr "Noņemt sākuma atstarpes"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, trimTrailingSpacesButton)
 #: widgets/EditProfileMousePage.ui:308
 #, kde-format
 msgid "Trim trailing spaces in selected text, useful in some instances"
-msgstr "Dzēst tukšu rakstzīmi atlasīta teksta beigās — reizēm noderīgi"
+msgstr "Noņemt beigu atstarpes atlasītajā tekstā — dažreiz noderīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, trimTrailingSpacesButton)
 #: widgets/EditProfileMousePage.ui:311
 #, kde-format
 msgid "Trim trailing spaces"
-msgstr "Dzēst atstarpi beigās"
+msgstr "Noņemt beigu atstarpes"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, clearSelectionButton)
 #: widgets/EditProfileMousePage.ui:318
 #, kde-format
 msgid "Clear selection after copying"
-msgstr ""
+msgstr "Notīrīt atlasi pēc kopēšanas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, clearSelectionButton)
 #: widgets/EditProfileMousePage.ui:321
-#, fuzzy, kde-format
-#| msgid "From selection"
+#, kde-format
 msgid "Clear selection"
-msgstr "No atlases"
+msgstr "Notīrīt atlasi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, underlineLinksButton)
 #: widgets/EditProfileMousePage.ui:360
@@ -5527,15 +5480,14 @@ msgid ""
 "Text recognized as a file, link or an email address can be opened by direct "
 "mouse click."
 msgstr ""
-"Teksts, kas atpazīts kā saite vai e-pasta adrese, var tikt atvērts ar "
-"vienkāršu peles klikšķi."
+"Tekstu, kas atpazīts kā datne, saite vai e-pasta adrese, var atvērt ar tiešu "
+"peles klikšķi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, openLinksByDirectClickButton)
 #: widgets/EditProfileMousePage.ui:389
-#, fuzzy, kde-format
-#| msgid "Open files/links by direct click"
+#, kde-format
 msgid "Open underlined files/links by direct click"
-msgstr "Atvērts datnes/saites ar vienkāršu klikšķi"
+msgstr "Atvērt pasvītrotās datnes/saites ar tiešu klikšķi"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, textEditorCommandLabel)
 #. i18n: ectx: property (toolTip), widget (QComboBox, textEditorCombo)
@@ -5551,13 +5503,13 @@ msgstr ""
 #: widgets/EditProfileMousePage.ui:401
 #, kde-format
 msgid "Text Editor Command: "
-msgstr "Teksta redaktora komanda:"
+msgstr "Teksta redaktora komanda: "
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowLinkEscapeSequenceButton)
 #: widgets/EditProfileMousePage.ui:446
 #, kde-format
 msgid "Allow escape sequences for links"
-msgstr "Saitēm atļaut atsoļa sekvenci"
+msgstr "Atļaut atsoļa secības saitēm"
 
 #. i18n: ectx: property (text), widget (QLabel, allowLinkEscapeSequenceButtonWarning)
 #: widgets/EditProfileMousePage.ui:453
@@ -5568,8 +5520,8 @@ msgid ""
 "implications before turning this on."
 msgstr ""
 "<b>UZMANĪBU</b>: Šai opcijai ir ietekme uz drošību, jo tā ļauj ļaundabīgai "
-"URL adresei parādīties kā citai adresei vai arī būt neredzamai."
-"<br>Pārliecinieties, ka saprotiet ietekmi uz drošību."
+"URL adresei parādīties kā citai adresei vai būt paslēptai.<br>Pirms "
+"ieslēgšanas pārliecinieties, ka saprotat sekas."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: widgets/EditProfileMousePage.ui:471
@@ -5590,21 +5542,20 @@ msgid ""
 "Some terminal applications have mouse support, this allows them to get it by "
 "default. It can be toggled on/off while running as well."
 msgstr ""
-"Dažām termināļa programmām ir peles atbalsts. Šī opcija palīdzēs tām to "
-"iegūt pēc noklusējuma, tomēr to iespējams arī ieslēgt vai izslēgt palaišanas "
-"laikā."
+"Dažām termināļa programmām ir peles atbalsts; šī opcija ļauj tām to saņemt "
+"pēc noklusējuma. To var ieslēgt un izslēgt arī darbības laikā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowMouseTrackingButton)
 #: widgets/EditProfileMousePage.ui:495
 #, kde-format
 msgid "Allow terminal applications to handle clicks and drags"
-msgstr "Atļaut termināļa programmām pārvaldīt klikšķināšanu un vilkšanu"
+msgstr "Atļaut termināļa programmām apstrādāt klikšķus un vilkšanu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ctrlRequiredForDragButton)
 #: widgets/EditProfileMousePage.ui:502
 #, kde-format
 msgid "Selected text will require control key plus click to drag."
-msgstr "Lai vilktu tekstu, jātur „Ctrl“ un peles taustiņš"
+msgstr "Lai vilktu atlasīto tekstu, jātur „Ctrl“ taustiņš un jānoklikšķina."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ctrlRequiredForDragButton)
 #: widgets/EditProfileMousePage.ui:505
@@ -5664,8 +5615,8 @@ msgid ""
 "Mouse scroll wheel will emulate up/down key presses in programs that use the "
 "Alternate Screen buffer (e.g. less)"
 msgstr ""
-"Peles rullītis atveidos tastatūras augšup/lejup pogu spiedienus programmās, "
-"kas izmanto alternatīvo ekrāna buferi (piemēram, „less“)"
+"Peles rullītis atdarinās augšup/lejup taustiņu spiedienus programmās, kas "
+"izmanto alternatīvo ekrāna buferi (piemēram, „less“)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableAlternateScrollingButton)
 #: widgets/EditProfileMousePage.ui:545
@@ -5782,7 +5733,7 @@ msgstr "Ritjoslas marķieru krāsa:"
 #: widgets/EditProfileScrollingPage.ui:264
 #, kde-format
 msgid "Color of scrollbar search highlighting lines:"
-msgstr "Atrasto izcelto līniju krāsa ritjoslā:"
+msgstr "Ritjoslas meklēšanas izcelšanas līniju krāsa:"
 
 #. i18n: ectx: property (text), widget (QLabel, lableSearchHighlighterOpacity)
 #: widgets/EditProfileScrollingPage.ui:282
@@ -5794,7 +5745,7 @@ msgstr "Meklēšanas izcelšanas līnijas necaurspīdība:"
 #: widgets/EditProfileScrollingPage.ui:305
 #, kde-format
 msgid "Size of each marker:"
-msgstr ""
+msgstr "Katra marķiera izmērs:"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, markerSizeWidget)
 #: widgets/EditProfileScrollingPage.ui:314
@@ -5804,10 +5755,9 @@ msgstr " %"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: widgets/EditProfileScrollingPage.ui:330
-#, fuzzy, kde-format
-#| msgid "Size of each marker (as a percentage of scrollbar length):"
+#, kde-format
 msgid "<i>Percentage of scrollbar length.</i>"
-msgstr "Katra marķiera izmērs (procentuāli no ritjoslas garuma):"
+msgstr "<i>Procentos no ritjoslas garuma.</i>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
 #: widgets/EditProfileTabsPage.ui:43
@@ -5831,19 +5781,16 @@ msgstr "Nepārtraukta klusuma slieksnis:"
 #: widgets/EditProfileTabsPage.ui:93
 #, kde-format
 msgid "The threshold for continuous silence to be detected by Konsole"
-msgstr "Nepārtraukta klusuma slieksnis, ko nosaka „Konsole“"
+msgstr "Nepārtraukta klusuma slieksnis, pēc kura „Konsole“ konstatē klusumu"
 
 #: widgets/HistorySizeWidget.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox Unit of scrollback"
-#| msgid " line"
-#| msgid_plural " lines"
+#, kde-format
 msgctxt "@item number of lines"
 msgid "%v line"
 msgid_plural "%v lines"
-msgstr[0] " rinda"
-msgstr[1] " rindas"
-msgstr[2] " rindu"
+msgstr[0] "%v rinda"
+msgstr[1] "%v rindas"
+msgstr[2] "%v rindu"
 
 #: widgets/HistorySizeWidget.cpp:56
 #, kde-format
@@ -5853,9 +5800,9 @@ msgid ""
 "choose a huge value, your system may run out of free RAM and cause serious "
 "issues with your system."
 msgstr ""
-"Izmantojot šo opciju, ritināšanas atmiņu dati būs saglabāti RAM. Ja "
-"izvēlēsities milzīgu vērtību, sistēmai var beigties brīva RAM atmiņa un "
-"rasties darbības traucējumi."
+"Izmantojot šo opciju, ritināšanas atmiņas dati tiks glabāti RAM. Ja "
+"izvēlēsities milzīgu vērtību, sistēmai var pietrūkt brīvas RAM atmiņas un "
+"rasties nopietni darbības traucējumi."
 
 #: widgets/HistorySizeWidget.cpp:68
 #, kde-kuit-format
@@ -5954,8 +5901,7 @@ msgid "Find the previous match for the current search phrase"
 msgstr "Atrast meklējamās frāzes iepriekšējo atbilstību"
 
 #: widgets/IncrementalSearchBar.cpp:103
-#, fuzzy, kde-format
-#| msgid "Case sensitive"
+#, kde-format
 msgctxt "@action:button"
 msgid "Case sensitive"
 msgstr "Reģistrjutīga"
@@ -5994,7 +5940,7 @@ msgstr "Izcelt visas atbilstības"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Sets whether matching text should be highlighted"
-msgstr "Nosaka, vai ir jāiekrāso atrastais teksts"
+msgstr "Nosaka, vai ir jāizceļ atrastais teksts"
 
 #: widgets/IncrementalSearchBar.cpp:141
 #, kde-format
@@ -6012,7 +5958,7 @@ msgstr "Nosaka, vai meklēšanai ir jāsākas no beigām"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "No wrap"
-msgstr "Bez aplaušanas"
+msgstr "Neturpināt no sākuma"
 
 #: widgets/IncrementalSearchBar.cpp:150
 #, kde-format
@@ -6070,7 +6016,7 @@ msgstr "&Ciļņu virsraksta formāts:"
 #: widgets/RenameTabWidget.ui:98
 #, kde-format
 msgid "Normal tab title format"
-msgstr "Normāls ciļņu virsraksta formāts"
+msgstr "Parasts ciļņu virsraksta formāts"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: widgets/RenameTabWidget.ui:105
@@ -6080,10 +6026,9 @@ msgstr "&Ciļņu krāsa:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: widgets/RenameTabWidget.ui:128
-#, fuzzy, kde-format
-#| msgid "Tab Co&lor:"
+#, kde-format
 msgid "&Activity Tab Color:"
-msgstr "&Ciļņu krāsa:"
+msgstr "&Aktivitātes cilnes krāsa:"
 
 #: widgets/TabTitleFormatButton.cpp:21
 #, c-format
@@ -6114,7 +6059,7 @@ msgstr "Lietotājvārds: %u"
 
 #: widgets/TabTitleFormatButton.cpp:27
 msgid "Local Host: %h"
-msgstr "Lokālais dators: %h"
+msgstr "Lokālais resursdators: %h"
 
 #: widgets/TabTitleFormatButton.cpp:28
 msgid "User's Bourne prompt sigil: %B"
@@ -6122,15 +6067,15 @@ msgstr "Lietotāja Borna uzvednes „sigil“: %B"
 
 #: widgets/TabTitleFormatButton.cpp:35
 msgid "User Name@ (if given): %U"
-msgstr "Lietotāja vārds@ (ja ir): %U"
+msgstr "Lietotājvārds@ (ja norādīts): %U"
 
 #: widgets/TabTitleFormatButton.cpp:36
 msgid "Remote Host (Short): %h"
-msgstr "Attālinātais dators (īsi): %h"
+msgstr "Attālais resursdators (īsi): %h"
 
 #: widgets/TabTitleFormatButton.cpp:37
 msgid "Remote Host (Long): %H"
-msgstr "Attālinātais dators (gari): %H"
+msgstr "Attālais resursdators (gari): %H"
 
 #: widgets/TabTitleFormatButton.cpp:38
 #, c-format
@@ -6176,7 +6121,7 @@ msgstr "Aizvērt termināli"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Restore terminal"
-msgstr "Atjaunināt termināli"
+msgstr "Atjaunot termināli"
 
 #: widgets/ViewContainer.cpp:87
 #, kde-format
@@ -6206,7 +6151,7 @@ msgstr "&Atdalīt cilni"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure or Rename Tab..."
-msgstr "&Konfigurēt vai pārsaukt cilni..."
+msgstr "&Konfigurēt vai pārdēvēt cilni..."
 
 #: widgets/ViewContainer.cpp:144
 #, kde-format
@@ -6215,12 +6160,10 @@ msgid "Close Tab"
 msgstr "Aizvērt cilni"
 
 #: widgets/ViewContainer.cpp:993 widgets/ViewContainer.cpp:1002
-#, fuzzy, kde-format
-#| msgctxt "@action Shortcut entry"
-#| msgid "Next View Container"
+#, kde-format
 msgctxt "As in Distrobox, Toolbox, Kapsule etc."
 msgid "Container"
-msgstr "Nākamais skata ietvars"
+msgstr "Konteiners"
 
 #: widgets/ViewContainer.cpp:1012
 #, kde-format
@@ -6228,7 +6171,7 @@ msgctxt ""
 "%1 is the type of container (e.g. Distrobox, Toolbox, Kapsule etc.), %2 its "
 "name"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #~ msgid ""
 #~ "The D-Bus methods sendText/runCommand were just used.  There are security "
