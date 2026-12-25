@@ -198,5 +198,3 @@ void Konsole::HotSpot::setDragPixmap(QDrag *drag, TerminalDisplay *td, QPoint dr
     const QPoint selectionTopLeft = td->topLeftWidgetPos(column, _startLine);
     drag->setHotSpot(dragPosition - selectionTopLeft);
 }
-
-#include "moc_HotSpot.cpp"
