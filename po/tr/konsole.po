@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-20 13:23+0300\n"
+"PO-Revision-Date: 2026-12-24 18:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -689,7 +689,7 @@ msgstr "AaZz09…"
 #, kde-format
 msgctxt "@title:group section header in new-tab menu"
 msgid "Host"
-msgstr "Makine"
+msgstr "Ana Bilgisayar"
 
 #: containers/ContainerRegistry.cpp:43
 #, kde-format
@@ -1597,7 +1597,7 @@ msgstr "SSH Yapılandırması"
 #: plugins/SSHManager/sshmanagermodel.cpp:103
 #, kde-format
 msgid "Host: %1"
-msgstr "Ana makine: %1"
+msgstr "Ana bilgisayar: %1"
 
 #: plugins/SSHManager/sshmanagerplugin.cpp:66
 #, kde-format
@@ -1690,7 +1690,7 @@ msgstr "SSH profili içe aktarıldı<br/>Bazı ayarlar salt okunur."
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:381
 #, kde-format
 msgid "Missing Hostname"
-msgstr "Eksik Ana Bilgisayar Adı"
+msgstr "Eksik ana bilgisayar adı"
 
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:386
 #, kde-format
@@ -1789,7 +1789,7 @@ msgstr "Listedeki bu girdinin adı"
 #: plugins/SSHManager/sshwidget.ui:99
 #, kde-format
 msgid "SSH Hostname"
-msgstr "SSH Ana Bilgisayar Adı"
+msgstr "SSH ana bilgisayar adı"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, hostname)
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, hostname)
@@ -3678,7 +3678,7 @@ msgstr "Görünümü Üst/Alt Şeklinde Böl"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Split View Automatically"
-msgstr "Görünümü Kendiliğinden Böl"
+msgstr "Görünümü Otomatik Olarak Böl"
 
 #: ViewManager.cpp:158
 #, kde-format
@@ -3696,7 +3696,7 @@ msgstr "Sonraki Sekmeden Görünümü Üst/Alt Şeklinde Böl"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Split View Automatically from next tab"
-msgstr "Sonraki Sekmeden Görünümü Kendiliğinden Böl"
+msgstr "Sonraki Sekmeden Görünümü Otomatik Olarak Böl"
 
 #: ViewManager.cpp:184
 #, kde-format
@@ -6061,7 +6061,7 @@ msgstr "Kullanıcı adı: %u"
 
 #: widgets/TabTitleFormatButton.cpp:27
 msgid "Local Host: %h"
-msgstr "Yerel makine: %h"
+msgstr "Yerel ana bilgisayar: %h"
 
 #: widgets/TabTitleFormatButton.cpp:28
 msgid "User's Bourne prompt sigil: %B"
@@ -6073,11 +6073,11 @@ msgstr "Kullanıcı adı@ (belirtilmişse): %U"
 
 #: widgets/TabTitleFormatButton.cpp:36
 msgid "Remote Host (Short): %h"
-msgstr "Uzak makine (kısa): %h"
+msgstr "Uzak ana bilgisayar (kısa): %h"
 
 #: widgets/TabTitleFormatButton.cpp:37
 msgid "Remote Host (Long): %H"
-msgstr "Uzak makine (uzun): %H"
+msgstr "Uzak ana bilgisayar (uzun): %H"
 
 #: widgets/TabTitleFormatButton.cpp:38
 #, c-format
