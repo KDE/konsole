@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1642,7 +1642,7 @@ msgstr "Kļūda, izdodot SSH komandu"
 msgid ""
 "Can't issue SSH command outside the shell application (eg, bash, zsh, sh)"
 msgstr ""
-"Nevar izdot SSH komandu ārpus čaulas programmas (piem., „bash“, „zsh“, „sh“)"
+"Nevar izdot SSH komandu ārpus čaulas lietotnes (piem., „bash“, „zsh“, „sh“)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:69
@@ -2792,7 +2792,7 @@ msgstr "Paziņojumi:"
 #: settings/GeneralSettings.ui:297
 #, kde-format
 msgid "All dialogs will be shown again"
-msgstr "Visi lodziņi tiks parādīti atkal"
+msgstr "Visi dialoglodziņi tiks parādīti atkal"
 
 #. i18n: ectx: property (text), widget (QPushButton, enableAllMessagesButton)
 #: settings/GeneralSettings.ui:300
@@ -3130,8 +3130,8 @@ msgid ""
 "format=guided&product=konsole&component=kpart\">bug report</a> if you desire "
 "a change to how these are handled.</body></html>"
 msgstr ""
-"<html><head/><body><p>Programmas, kas izmanto „KonsolePart“, koplieto "
-"profilus.</p><p>Ar „Konsole“ vai citām programmām tās nekoplieto:"
+"<html><head/><body><p>Lietotnes, kas izmanto „KonsolePart“, koplieto "
+"profilus.</p><p>Ar „Konsole“ vai citām lietotnēm tās nekoplieto:"
 "<ul><li>noklusējuma profilu</li><li>rādīšanu izvēlnē</li><li>saīsnes</li></"
 "ul></p><p>Droši aizpildiet „Konsole“ <a href=\"https://bugs.kde.org/"
 "enter_bug.cgi?format=guided&product=konsole&component=kpart\">kļūdas "
@@ -5542,14 +5542,14 @@ msgid ""
 "Some terminal applications have mouse support, this allows them to get it by "
 "default. It can be toggled on/off while running as well."
 msgstr ""
-"Dažām termināļa programmām ir peles atbalsts; šī opcija ļauj tām to saņemt "
+"Dažām termināļa lietotnēm ir peles atbalsts; šī opcija ļauj tām to saņemt "
 "pēc noklusējuma. To var ieslēgt un izslēgt arī darbības laikā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowMouseTrackingButton)
 #: widgets/EditProfileMousePage.ui:495
 #, kde-format
 msgid "Allow terminal applications to handle clicks and drags"
-msgstr "Atļaut termināļa programmām apstrādāt klikšķus un vilkšanu"
+msgstr "Atļaut termināļa lietotnēm apstrādāt klikšķus un vilkšanu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ctrlRequiredForDragButton)
 #: widgets/EditProfileMousePage.ui:502
@@ -5801,8 +5801,8 @@ msgid ""
 "issues with your system."
 msgstr ""
 "Izmantojot šo opciju, ritināšanas atmiņas dati tiks glabāti RAM. Ja "
-"izvēlēsities milzīgu vērtību, sistēmai var pietrūkt brīvas RAM atmiņas un "
-"rasties nopietni darbības traucējumi."
+"izvēlēsities milzīgu vērtību, sistēmai var pietrūkt brīvas operatīvās "
+"atmiņas un rasties nopietni darbības traucējumi."
 
 #: widgets/HistorySizeWidget.cpp:68
 #, kde-kuit-format
@@ -6193,13 +6193,11 @@ msgstr "%1: %2"
 #~ msgstr "Nevienu"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgctxt "@title:window"
 #~ msgid "Save File"
 #~ msgstr "Atvērt datņu pārvaldnieku"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgctxt "@title:window"
 #~ msgid "Open File"
 #~ msgstr "Atvērt datņu pārvaldnieku"
@@ -6208,24 +6206,20 @@ msgstr "%1: %2"
 #~ msgstr "Izmērs: XXX x XXX"
 
 #, fuzzy
-#~| msgid "&Set as Default"
 #~ msgctxt "Name of the default/builtin profile"
 #~ msgid "Default"
 #~ msgstr "Ie&statīt kā noklusēto"
 
 #, fuzzy
-#~| msgid "&Set as Default"
 #~ msgctxt "@label:textbox added to the name of the current default profile"
 #~ msgid " (default)"
 #~ msgstr "Ie&statīt kā noklusēto"
 
 #, fuzzy
-#~| msgid "SGI port"
 #~ msgid "Import"
 #~ msgstr "SGI ports"
 
 #, fuzzy
-#~| msgid "Show menubar by default"
 #~ msgid "Show menubar"
 #~ msgstr "Pēc noklusējuma rādīt izvēļņu joslu"
 
@@ -6233,7 +6227,6 @@ msgstr "%1: %2"
 #~ msgstr "Pēc noklusējuma rādīt izvēļņu joslu"
 
 #, fuzzy
-#~| msgid "Show menu bar in new windows"
 #~ msgid "Show menubar by default in each Konsole window"
 #~ msgstr "Rādīt izvēlnes joslu jaunajos logos"
 
@@ -6243,19 +6236,15 @@ msgstr "%1: %2"
 #~ "<p>Katram profilam jābūt ar nosaukumu, pirms to var saglabāt diskā.</p>"
 
 #, fuzzy
-#~| msgid "&Set as Default"
 #~ msgctxt "@label:textbox Name of the current default profile"
 #~ msgid " (Default)"
 #~ msgstr "Ie&statīt kā noklusēto"
 
 #, fuzzy
-#~| msgid "New Color Scheme"
 #~ msgid "Color from theme"
 #~ msgstr "Jauna krāsu shēma"
 
 #, fuzzy
-#~| msgctxt "@title:column Display profile in file menu"
-#~| msgid "Show in Menu"
 #~ msgctxt ""
 #~ "@info:tooltip List item's checkbox for making item (profile) visible in a "
 #~ "menu"
@@ -6263,7 +6252,6 @@ msgstr "%1: %2"
 #~ msgstr "Rādīt izvēlnē"
 
 #, fuzzy
-#~| msgid "Tab Bar"
 #~ msgctxt "@title Preferences page name"
 #~ msgid "Tab Bar"
 #~ msgstr "Cilņu josla"
@@ -6273,7 +6261,6 @@ msgstr "%1: %2"
 #~ msgstr "Pā&rdēvēt cilni..."
 
 #, fuzzy
-#~| msgid "Confirm Close"
 #~ msgctxt "@action:button"
 #~ msgid "Confirm &paste"
 #~ msgstr "Apstiprināt aizvēršanu"
@@ -6286,18 +6273,15 @@ msgstr "%1: %2"
 #~ msgstr "Ciļņu josla"
 
 #, fuzzy
-#~| msgid "&Paste Location"
 #~ msgctxt "@title Preferences page name"
 #~ msgid "File Location"
 #~ msgstr "&Ielīmēt vietu"
 
 #, fuzzy
-#~| msgid "&Paste Location"
 #~ msgid "Use user specific location"
 #~ msgstr "&Ielīmēt vietu"
 
 #, fuzzy
-#~| msgid "&Paste Location"
 #~ msgid "Use specified loca&tion"
 #~ msgstr "&Ielīmēt vietu"
 
@@ -6305,7 +6289,6 @@ msgstr "%1: %2"
 #~ msgstr "Konsole logs"
 
 #, fuzzy
-#~| msgid "Click to toggle status"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Click to toggle status"
 #~ msgstr "Spiediet, lai pārslēgtu statusu"
@@ -6359,13 +6342,10 @@ msgstr "%1: %2"
 #~ msgstr "Aizvērt pārējos skatus"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu The host the user is connected to via ssh"
-#~| msgid "%1"
 #~ msgid "%1"
 #~ msgstr "%1"
 
 #, fuzzy
-#~| msgid "Select All"
 #~ msgid "Select Any Font"
 #~ msgstr "Izvēlēties visu"
 
@@ -6425,12 +6405,10 @@ msgstr "%1: %2"
 #~ msgstr "Bez atpakaļritināšanas"
 
 #, fuzzy
-#~| msgid "Show window title on the titlebar"
 #~ msgid "Show application name on the titlebar"
 #~ msgstr "Rādīt loga virsrakstu virsraksta joslu"
 
 #, fuzzy
-#~| msgid "Show window title on the titlebar"
 #~ msgid "Show \"- Konsole\" on the titlebar"
 #~ msgstr "Rādīt loga virsrakstu virsraksta joslu"
 
@@ -6465,13 +6443,11 @@ msgstr "%1: %2"
 #~ msgstr "Ikona:"
 
 #, fuzzy
-#~| msgid "Click to rename profile"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Click to rename profile"
 #~ msgstr "Spiediet, lai pārdēvētu profilu"
 
 #, fuzzy
-#~| msgid "Konsole"
 #~ msgctxt "@title"
 #~ msgid "Demo KonsolePart"
 #~ msgstr "Konsole"
@@ -6480,7 +6456,6 @@ msgstr "%1: %2"
 #~ msgstr "DEC VT420 terminālis"
 
 #, fuzzy
-#~| msgid "Use --nofork to run in the foreground (helpful with the -e option)."
 #~ msgctxt "@info:shell"
 #~ msgid "Use --nofork to run in the foreground (helpful with the -e option)."
 #~ msgstr ""
