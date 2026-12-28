@@ -580,7 +580,7 @@ msgstr "Tanlaş"
 #: colorscheme/ColorSchemeEditor.ui:165
 #, kde-format
 msgid "Wallpaper scaling:"
-msgstr "Fon rasmini massştablaş:"
+msgstr "Fon rasmini masştablaş:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, wallpaperScalingType)
 #: colorscheme/ColorSchemeEditor.ui:173
@@ -610,7 +610,7 @@ msgstr "Moslaştiriş"
 #: colorscheme/ColorSchemeEditor.ui:193
 #, kde-format
 msgid "NoScaling"
-msgstr "Massştablanmasin"
+msgstr "Masştablanmasin"
 
 #. i18n: ectx: property (text), widget (QLabel, wallpaperFlipLabel)
 #: colorscheme/ColorSchemeEditor.ui:205
@@ -726,7 +726,7 @@ msgstr "Filtr:"
 #: CopyInputDialog.ui:46
 #, kde-format
 msgid "Select All"
-msgstr "Yangi jild"
+msgstr "Hammasini tanlaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, deselectAllButton)
 #: CopyInputDialog.ui:53
@@ -1933,7 +1933,7 @@ msgstr "&Printer uçun qulay rejim (qora matn, orqa fonsiz)"
 #: PrintOptions.ui:46 settings/konsole.kcfg:224
 #, kde-format
 msgid "&Scale output"
-msgstr "Çiqişni &massştablaş"
+msgstr "Çiqişni &masştablaş"
 
 #: profile/Profile.cpp:287
 #, kde-format
@@ -3998,7 +3998,7 @@ msgstr "URL maslahatlarini pastdan boşlab teskari tartibda raqamlaş"
 #: widgets/EditProfileAdvancedPage.ui:169
 #, kde-format
 msgid "Reverse URL hint numbering"
-msgstr "Teskari URL maslahatlarini raqamlaş"
+msgstr "URL maslahatlarini teskari raqamlaş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBlinkingTextButton)
 #: widgets/EditProfileAdvancedPage.ui:182
@@ -4239,7 +4239,7 @@ msgstr "Vertikal çiziq (I-Beam)"
 #, kde-format
 msgctxt "A hortizonal line on the bottom edge"
 msgid "Underline"
-msgstr "Tagini çiziş"
+msgstr "Tagçiziq"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: widgets/EditProfileAppearancePage.ui:295
@@ -4624,7 +4624,7 @@ msgstr ""
 #: widgets/EditProfileAppearancePage.ui:1098
 #, kde-format
 msgid "Table characters BiDi mode override"
-msgstr "Jadval belgilari BiDi rejimini bekor qiladi"
+msgstr "Jadval belgilari uçun BiDi rejimini qayta belgilaş"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ignoreWcWidth)
 #: widgets/EditProfileAppearancePage.ui:1111
@@ -4792,7 +4792,7 @@ msgstr "Aylantiriş (Skrolling)"
 #: widgets/EditProfileDialog.cpp:159
 #, kde-format
 msgid "Keyboard"
-msgstr "Tugmatag"
+msgstr "Klaviatura"
 
 #: widgets/EditProfileDialog.cpp:160
 #, kde-format
@@ -5631,8 +5631,8 @@ msgid ""
 "When positioning the mouse over a hexadecimal color it will be displayed in "
 "a frame next to the mouse pointer"
 msgstr ""
-"Siçqonça öltilik (hexadecimal) rang kodi ustiga olib borilganda, u siçqonça "
-"körsatkiçi yonidagi ramkada körsatiladi"
+"Siçqonça ön oltilik (hexadecimal) rang kodi ustiga olib borilganda, u "
+"siçqonça körsatkiçi yonidagi ramkada körsatiladi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowColorFilters)
 #: widgets/EditProfileMousePage.ui:535
@@ -5894,7 +5894,7 @@ msgstr "Oldingi çiqişni eslab qolmaslik"
 #, kde-format
 msgctxt "Do not save any lines to the scrollback history"
 msgid "&None"
-msgstr "&Heç biriga"
+msgstr "&Yöq"
 
 #: widgets/IncrementalSearchBar.cpp:51
 #, kde-format
@@ -6116,7 +6116,7 @@ msgstr "Buyruq va argumentlar: %c"
 #: widgets/TabTitleFormatButton.cpp:48
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöyiş"
 
 #: widgets/TabTitleFormatButton.cpp:73
 #, kde-format
