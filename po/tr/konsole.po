@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-24 18:03+0300\n"
+"PO-Revision-Date: 2026-12-29 23:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -4903,7 +4903,7 @@ msgstr "Çevreyi Düzenle"
 #: widgets/EditProfileDialog.cpp:684
 #, kde-format
 msgid "One environment variable per line"
-msgstr "Her satıra bir çevre değişkeni"
+msgstr "Her satıra bir ortam değişkeni"
 
 #: widgets/EditProfileDialog.cpp:717
 #, kde-format
@@ -5094,7 +5094,7 @@ msgstr "Çevre:"
 #: widgets/EditProfileGeneralPage.ui:228
 #, kde-format
 msgid "Edit the list of environment variables and associated values"
-msgstr "Çevresel değişkenler ve ilgili değerler listesini düzenle"
+msgstr "Ortam değişkenleri ve ilgili değerler listesini düzenle"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: widgets/EditProfileGeneralPage.ui:259
@@ -5401,7 +5401,7 @@ msgstr "Seçince kopyala"
 #, kde-format
 msgid "Copy text as HTML (including formatting, font faces, colors... etc)"
 msgstr ""
-"Metni HTML olarak kopyala (biçimlendirme, yazı tipleri, renkler vb. dahil)"
+"Metni HTML olarak kopyala (biçimlendirme, yazı tipleri, renkler vb. dâhil)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, copyTextAsHTMLButton)
 #: widgets/EditProfileMousePage.ui:291

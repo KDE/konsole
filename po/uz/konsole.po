@@ -3177,7 +3177,7 @@ msgstr ""
 #: settings/ProfileSettings.ui:67
 #, kde-format
 msgid "&Edit..."
-msgstr "&Tahrirlaş"
+msgstr "&Tahrirlaş..."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, deleteProfileButton)
 #: settings/ProfileSettings.ui:77
@@ -3888,7 +3888,7 @@ msgstr "Barça körinişlarga bir xil ölçam beriş"
 #, kde-format
 msgctxt "@action Shortcut entry"
 msgid "Switch to Tab %1"
-msgstr "%1-varaqaga ötiş"
+msgstr "%1-tabga ötiş"
 
 #: ViewManager.cpp:603
 #, kde-format
