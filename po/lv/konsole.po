@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:08+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -5997,14 +5997,14 @@ msgid ""
 "Tab title format used when a remote command (e.g. connection to another "
 "computer via SSH) is being executed"
 msgstr ""
-"Cilnes virsraksta formāts, kad tiek izpildīta attālināta komanda (piemēram, "
+"Cilnes virsraksta formāts, kad tiek izpildīta attāla komanda (piemēram, "
 "pieslēgšanās citam datoram caur SSH)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: widgets/RenameTabWidget.ui:60
 #, kde-format
 msgid "Remote tab title format:"
-msgstr "Attālināto ciļņu virsrakstu formāts:"
+msgstr "Attālo ciļņu virsrakstu formāts:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widgets/RenameTabWidget.ui:79
@@ -6097,7 +6097,7 @@ msgstr "Ievietot virsraksta formātu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Insert remote title format"
-msgstr "Ievietot attālinātā virsraksta formātu"
+msgstr "Ievietot attālā virsraksta formātu"
 
 #: widgets/TerminalHeaderBar.cpp:80 widgets/TerminalHeaderBar.cpp:188
 #, kde-format
