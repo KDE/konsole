@@ -39,3 +39,4 @@ Options:
  cppcheck-ignore-files:
   - src/characters/CharacterWidth.src.cpp
 #        - autotests
+ enable-ubsan: true
